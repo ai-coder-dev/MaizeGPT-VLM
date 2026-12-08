@@ -5,7 +5,11 @@ publications and grounding-checked (and agronomist-verified where marked). This
 script maps its rows onto the VLM's problem ids and writes knowledge/advice.json,
 so the image app and the chatbot give the same, sourced advice.
 
-Usage:
+Preferred (Dec 2026): export from MaizeGPT-BE's shared problem cards, so the photo app and the chatbot
+show the same products and doses, newest ICAR-IIMR source first, and never name a variety as resistant:
+    python training/export_advice.py --cards "<MaizeGPT-BE>/knowledge/tables/problem_cards.json"
+
+Legacy (builds advice directly from the table rows):
     python training/export_advice.py --table "<MaizeGPT-BE>/knowledge/tables/pests_diseases.json" [--verified-only]
 """
 
@@ -118,11 +122,48 @@ def best_problem(row: dict):
     return best
 
 
+def from_cards(path: Path) -> dict:
+    """VLM advice entries from MaizeGPT-BE problem cards (same chemicals as the chatbot)."""
+    cards = json.loads(path.read_text())["cards"]
+    advice = {}
+    for pid, card in cards.items():
+        # Immediate field steps first; the generic resistant-hybrid advice is for the next sowing, so it comes 4th
+        # (the app shows the first 4 cultural steps).
+        cultural = list(card.get("cultural", []))
+        if card.get("resistance_note"):
+            cultural.insert(min(3, len(cultural)), card["resistance_note"])
+        advice[pid] = {
+            "causal_organism": card.get("causal_organism", ""),
+            "cultural": cultural[:8],
+            "biological": card.get("biological", [])[:8],
+            "chemical": [{k: chem.get(k, "") for k in ("product", "dose", "method", "timing", "source")}
+                         for chem in card.get("chemical", [])],
+            "etl": card.get("etl", ""),
+            "sources": card.get("sources", [])[:4],
+            "verified": bool(card.get("verified")),
+            "blocked": card.get("blocked", []),
+            "rejected_entries": card.get("rejected_entries", []),
+            "from_card": True,
+        }
+    return advice
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--table", type=Path, required=True)
+    parser.add_argument("--cards", type=Path, help="MaizeGPT-BE knowledge/tables/problem_cards.json (preferred)")
+    parser.add_argument("--table", type=Path, help="legacy: MaizeGPT-BE knowledge/tables/pests_diseases.json")
     parser.add_argument("--verified-only", action="store_true")
     args = parser.parse_args()
+    if args.cards:
+        advice = from_cards(args.cards)
+        OUT.write_text(json.dumps(advice, indent=2, ensure_ascii=False))
+        print(f"advice for {len(advice)} problems (from shared cards) -> {OUT.relative_to(ROOT)}")
+        for pid in KEYWORDS:
+            e = advice.get(pid)
+            print(f"  {pid:28} {'-' if not e else f'{len(e['chemical'])} chem, {len(e['cultural'])} cultural'}")
+        return
+    if not args.table:
+        parser.error("give --cards (preferred) or --table")
 
     policy_path = args.table.parent / "chemical_policy.json"
     policy = json.loads(policy_path.read_text()) if policy_path.exists() else {}

@@ -35,7 +35,7 @@ farmer photo (leaf, stalk, cob, tassel or insect)
 
 **Safety rules**
 - "Healthy" is shown only when both models agree. Otherwise the app says "No clear problem visible (not confirmed)".
-- Chemicals are shown only for confident diagnoses. They come from `knowledge/advice.json`, which is exported from the MaizeGPT ICAR-IIMR table. Pesticides banned in India are never shown.
+- Chemicals are shown only for confident diagnoses. They come from `knowledge/advice.json`, which is exported from MaizeGPT-BE's shared problem cards, so the photo app and the MaizeGPT chatbot give the same products and doses (newest ICAR-IIMR source first). Pesticides banned in India are never shown, and no variety is ever named as resistant (resistance advice is generic, as ICAR-IIMR asked in Dec 2026).
 - The 13 problems with too few photos to train are covered by the second check only: BLSB, stalk rots, polysora rust, head smut, ear rot and others.
 
 ## Files
@@ -57,7 +57,8 @@ python training/build_dataset.py --agronomist-dir "<MaizeGPT-BE>/test_data"
 python training/extract_pdf_figures.py --raw-manifest "<MaizeGPT-BE>/knowledge/raw/manifest.json"
 python training/filter_iimr_photos.py --be-env "<MaizeGPT-BE>/.env"
 python training/train_head.py
-python training/export_advice.py --table "<MaizeGPT-BE>/knowledge/tables/pests_diseases.json"
+python training/export_advice.py --cards "<MaizeGPT-BE>/knowledge/tables/problem_cards.json"   # after MaizeGPT-BE: python ingest/build_problem_cards.py
+python -m pytest tests -q                                                                    # advice rules: no cultivar names, English doses
 ```
 
 Image sources: RootsGoods agronomist photos; Mendeley *Corn Leaf Disease Classification Dataset* (CC BY 4.0); University of Pretoria *Diseases of maize in the field* (CC BY 4.0); iNaturalist research-grade CC0 / CC BY / CC BY-SA photos; and photos from ICAR-IIMR bulletins.

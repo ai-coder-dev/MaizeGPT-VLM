@@ -1,509 +1,480 @@
 {
-  "maize_aphid": {
-    "causal_organism": "Rhopalosiphum maidis",
-    "cultural": [
-      "Mechanical removal of infested shoots.",
-      "Conserve predators such as mirid bug, lady birdbeetles, lacewing, wasp, dragonfly, spiders, robber fly, reduviid bug, praying mantis, fire ants, big eyed bugs, pentatomid bug, earwigs, ground beetles, rove beetles etc.",
-      "Deep summer ploughing followed by fallowing helps in exposing resting stage of pests.",
-      "Inter-cropping with legume reduces borer incidence; maize-soybean/Maize-Cowpea/ Maize-Green gram are some of the good examples.",
-      "Use of well decomposed farm yard manure (FYM) reduces termite attack.",
-      "Plant spacing 75 cm x 20 cm in Kharif and 60 cm x 20 cm in Rabi is recommended.",
-      "Balanced use of fertilizers (NPK 120:60:40) kg/ha and supplement of micronutrient are the some of the key cultural practices recommended."
-    ],
-    "biological": [
-      "Conservation of natural enemies such as coccinellids, chrysopids and syrphids that are found to feed on the aphids.",
-      "Chrysoperla carnea @ 5000 first instars grub/acre for two releases for 15 days to control maize aphids.",
-      "Chrysoperla carnea @ 5000 first instars grub/acre for two releases for 15 days to control maize aphids, Rhopalosiphum maidis"
-    ],
-    "chemical": [],
-    "etl": "",
-    "sources": [
-      "ICAR-IIMR, Conservation Agriculture in Maize Systems (2024), p. 20",
-      "ICAR-IIMR, Management of Fall Armyworm & Aflatoxin in Maize (2024), p. 20",
-      "ICAR-IIMR, Integrated Management Strategies for Major Crop Pests and Diseases in Developing Countries (2020), p. 23",
-      "ICAR-IIMR, Integrated Management Strategies for Major Crop Pests and Diseases in Developing Countries (2020), p. 82"
-    ],
-    "verified": false,
-    "blocked": [],
-    "rejected_entries": []
-  },
-  "turcicum_leaf_blight": {
-    "causal_organism": "Exserohilum turcicum",
-    "cultural": [
-      "Grow hybrids reported as resistant or moderately resistant: IMH 225, IMH 226, IMH 228, IMH 222, IMH 223, IMH 224.",
-      "Collect and remove any infected crop residue from the field.",
-      "Grow maize hybrids that are recommended for their resistance or tolerance to TLB.",
-      "Practice proper crop rotation with non-cereal crops.",
-      "IMH 227 hybrid is moderately resistant to Turcicum leaf blight.",
-      "IMH 221 has shown tolerance to Turcicum leaf blight.",
-      "DMRH 1305 is tolerant to Turcicum leaf blight.",
-      "DMRH 1308 is tolerant to Turcicum leaf blight."
-    ],
-    "biological": [],
-    "chemical": [
-      {
-        "product": "Azoxystrobin 18.2% + Difenconazole 11.4% w/w SC",
-        "dose": "1ml/l of water",
-        "method": "Foliar spray",
-        "timing": "The first spray should be applied immediately after symptom appearance, followed by a second spray at 10-15 days interval.",
-        "source": "Maize Diseases and their Management (2024), p. 2"
-      },
-      {
-        "product": "Indofil M-45 (Mancozeb)",
-        "dose": "2.5 g/l of water",
-        "method": "Foliar spray",
-        "timing": "The first spray should be applied immediately after symptom appearance, followed by a second spray at 10-15 days interval.",
-        "source": "Maize Diseases and their Management (2024), p. 2"
-      },
-      {
-        "product": "Zineb",
-        "dose": "2.5-4.0 g/L water",
-        "method": "Spray",
-        "timing": "2-4 times at 8-10 days intervals",
-        "source": "Specialty Maize Cultivation Practices for Livelihood Security (2024), p. 14"
-      },
-      {
-        "product": "Bavistin + Captan in 1:1 ratio",
-        "dose": "2.0 g kg-1 seed",
-        "method": "Seed treatment",
-        "timing": "before sowing",
-        "source": "Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 44"
-      },
-      {
-        "product": "copper fungicides",
-        "dose": "3 g/L",
-        "method": "spraying in the whorls of plant",
-        "timing": "twice a week for four weeks before silking for management of brown spot disease",
-        "source": "Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 122"
-      }
-    ],
-    "etl": "",
-    "sources": [
-      "ICAR-IIMR, ICAR-IIMR at a Glance (2024), p. 20",
-      "ICAR-IIMR, Maize Diseases and their Management (2024), p. 2",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 13",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 14"
-    ],
-    "verified": false,
-    "rejected_entries": [
-      "Bavistin + Captan",
-      "Maneb 2.5-4.0 g/L water",
-      "एजोक्सीस्ट्रोबिन 25 एस.सी. 1.0 मिलीग्राम/प्रति लीटर पानी",
-      "जिनेब/ मानेब 2 ग्रा./ लीटर पानी",
-      "डाइफेनोकोनाजोल 25 ई.सी. 2.5 मिलीग्राम/लीटर पानी",
-      "मैन्कोजेब एक लीटर पानी में 2.5 से 4 ग्राम"
-    ],
-    "blocked": [
-      "benomyl, carbendazim and oxycarboxin"
-    ]
-  },
   "maydis_leaf_blight": {
-    "causal_organism": "Bipolaris maydis",
+    "causal_organism": "Cochliobolus heterostrophus Nisikado & Miyake (Anamorph: Bipolaris maydis, syn. Drechslera maydis, Helminthosporium maydis Nisikado & Miyake)",
     "cultural": [
-      "Grow hybrids reported as resistant or moderately resistant: IMH 225, IMH 226, IMH 228, IMH 222, IMH 223, IMH 224, PMH 4.",
+      "The text reports more infection in late-sown crops (July-Aug) than in crops sown earlier during May- June.",
+      "Destroy infected crop residue from the field",
       "Collect and remove any infected crop residue from the field.",
-      "Grow maize hybrids that are recommended for their resistance or tolerance to MLB.",
-      "IMH 227 hybrid is moderately resistant to Maydis leaf blight.",
-      "IMH 221 has shown tolerance to maydis leaf blight.",
-      "DMRH 1305 is tolerant to maydis leaf blight.",
-      "IMHB-1539 is tolerant to maydis leaf blight.",
-      "PMH1-LP: Moderate resistant (MR) to maydis leaf blight (MLB)."
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Maydis leaf blight (MLB) for your state/zone; ask your KVK or the state agriculture department for the current list.",
+      "Deep ploughing of previous crop residue through",
+      "Collect the infected crop residue from the field and destroy it.",
+      "The crop debris should be ploughed down."
     ],
     "biological": [],
     "chemical": [
       {
-        "product": "Mancozeb 75 WP",
-        "dose": "2.5 g/litre water",
+        "product": "mancozeb 75 WP",
+        "dose": "2.5 g/l water",
         "method": "Foliar spray",
-        "timing": "45 days after sowing (DAS)",
-        "source": "ICAR-IIMR at a Glance (2024), p. 20"
+        "timing": "@ 45 DAS",
+        "source": "ICAR-IIMR At a Glance (2026), p. 16"
       },
       {
-        "product": "Azoxystrobin 18.2% w/w + Difenoconazole 11.4% w/w SC",
+        "product": "azoxystrobin 18.2% w/w + difenoconazole 11.4% w/w SC",
         "dose": "1 ml/l water",
         "method": "Foliar spray",
-        "timing": "55 DAS",
-        "source": "ICAR-IIMR at a Glance (2024), p. 20"
+        "timing": "at 55 DAS",
+        "source": "ICAR-IIMR At a Glance (2026), p. 16"
       },
       {
         "product": "Thiram",
         "dose": "3 g/kg seed",
         "method": "Seed treatment",
         "timing": "",
-        "source": "ICAR-IIMR at a Glance (2024), p. 23"
+        "source": "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 143"
       },
       {
-        "product": "Dithane Z-78",
+        "product": "Dithane Z-78 or Zineb",
         "dose": "2.5-4 g/L water",
         "method": "Spray",
-        "timing": "Repeat the spray at 8-10 days interval",
-        "source": "Specialty Maize Cultivation Practices for Livelihood Security (2024), p. 14"
+        "timing": "repeat the spray at 8- 10 days interval",
+        "source": "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2026), p. 14"
       },
       {
-        "product": "Zineb",
-        "dose": "2.5-4 g/L water",
-        "method": "Spray",
-        "timing": "Repeat the spray at 8-10 days interval",
-        "source": "Specialty Maize Cultivation Practices for Livelihood Security (2024), p. 14"
+        "product": "azoxystrobin 18.2% w/w + cyproconazole 7.3% w/w SC (Ampect Xtra)",
+        "dose": "0.20%",
+        "method": "Foliar spray",
+        "timing": "at 30 DAS or initial disease appearance, followed by a second spray after 15 days",
+        "source": "ICAR-IIMR At a Glance (2026), p. 16"
+      },
+      {
+        "product": "Bavistin + Captan",
+        "dose": "1:1 ratio@ 2 g/ kg seed",
+        "method": "Seed treatment",
+        "timing": "",
+        "source": "ICAR-IIMR, Maize Production in India- a guide of best sowing practices for maize (2025), p. 2"
       }
     ],
     "etl": "",
     "sources": [
-      "ICAR-IIMR, ICAR-IIMR at a Glance (2024), p. 20",
-      "ICAR-IIMR, ICAR-IIMR at a Glance (2024), p. 23",
-      "ICAR-IIMR, Maize Diseases and their Management (2024), p. 2",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 13"
+      "ICAR-IIMR At a Glance (2026), p. 16",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 143",
+      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2026), p. 14",
+      "ICAR-IIMR, Maize Production in India- a guide of best sowing practices for maize (2025), p. 2"
     ],
     "verified": false,
+    "blocked": [],
     "rejected_entries": [
-      "Bavistin + Captan"
+      "Bavistin + Captan  Seed treatment; use in 1:1 ratio Before sowing",
+      "इंडोफिल एम–45 (मैन्कोजेब) 2.5 ग्राम/लीटर पानी पत्तियों पर छिड़काव बुवाई के लगभग 30–35 दिनों के बाद; इसके बाद 10 दिन के अंतराल पर या आवश्यकता पड़ने पर लक्षणों के प्रकट होने के तुरंत बाद दो छिड़काव करें।",
+      "एजोविस्ट्रोबिन 18.2% + डिफेंसकोनाजोल 11.4% w/w एससी (एमिस्टर टॉप 325 एस सी) 1 मिली/लीटर पानी पत्तियों पर छिड़काव लक्षण दिखने पर पत्तियों पर तुरंत छिड़काव करें।",
+      "पाइरोवेल्स्ट्रोबिन 133 ग्राम/लीटर + एपॉक्सिकोनाजोल 50ग्राम/लीटर (ओपेरा बास्फ) @ 0.15 %; 1.5 मिली/लीटर पानी पत्तियों पर छिड़काव लक्षण दिखने पर पत्तियों पर तुरंत छिड़काव करें।"
     ],
-    "blocked": []
+    "from_card": true
   },
-  "banded_leaf_sheath_blight": {
-    "causal_organism": "Rhizoctonia solani f.sp. sasakii",
+  "turcicum_leaf_blight": {
+    "causal_organism": "Exserohilum turcicum",
     "cultural": [
-      "Grow hybrids reported as resistant or moderately resistant: PMH 4.",
-      "Soil amendment with Trichoderma harzianum formulation @ 6t/acre Farm yard manure.",
-      "Remove the lower 2-3 leaves in contact with the soil along with their sheaths. This practice reduces the chances of the pathogen spreading from infected plant debris to healthy plants.",
+      "Implement crop rotation to break the disease cycle and reduce pathogen inoculum in the field.",
+      "Adopt proper field sanitation, including removal and destruction of infected crop residues, to minimize primary inoculum sources.",
+      "Crop rotation with a non-host crop like legumes to reduce the disease severity and to minimize the carryover of fungal inoculum in residues.",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Turcicum leaf blight (TLB) for your state/zone; ask your KVK or the state agriculture department for the current list.",
       "Collect and remove any infected crop residue from the field.",
-      "Grow maize hybrids that are recommended for their resistance or tolerance to BLSB.",
-      "DMRH 1305 is tolerant to Banded leaf and sheath blight.",
-      "IMHB-1539 is tolerant to Banded leaf and sheath blight.",
-      "ISCH 601 showed moderate resistance (MR) to BLSB in the peninsular zone (PZ)."
+      "Practice proper crop rotation with non-cereal crops.",
+      "Moderately Resistance to Turcicum leaf blight (TLB)"
     ],
     "biological": [
-      "Trichoderma harzianum formulation @ 6t/acre Farm yard manure",
-      "neem leaf extract @ 1% at 15 days after inoculation",
-      "Apply IDM module as soil amendment with Trichoderma harzianum formulation @ 6 t/acre Farm yard manure.",
-      "Seed treatment of peat based formulation (Pseudomonas fluorescence) @ 16 g/kg of seed.",
-      "Seed treatment with peat based formulation of Pseudomonas fluorescence @ 16 g/kg of seed or 2.5 kg /ha as soil application (Shekhar et al., 2011).",
-      "Seed treatment with peat based formulation (Pseudomonas fluorescence) @ 16 g/kg of seed or as soil application @ 7g/liter of water (soil drenching).",
-      "Seed treatment of peat based formulation @ 16 g/kg of Pseudomonas fluorescence or as soil application @ 7 g/L of water.",
-      "पीट आधारित स्टुडियोमोनास फ्लोरीसेंस संयोजन 16 ग्राम/कि. ग्राम. बीज की दर से बीज उपचार करना चाहिए।"
+      "Seed treatment with Trichoderma @ 6 g per kg seeds before sowing."
     ],
     "chemical": [
       {
-        "product": "Salicylic acid",
-        "dose": "100 ppm",
-        "method": "Seed treatment",
+        "product": "Azoxystrobin 18.2% w/w + Difenoconazole 11.4% w/w SC",
+        "dose": "1 ml/L of water",
+        "method": "foliar application",
         "timing": "",
-        "source": "ICAR-IIMR at a Glance (2024), p. 20"
+        "source": "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 143"
       },
       {
-        "product": "Azoxystrobin 18.2% w/w + Difenoconazole 11.4% w/w SC",
-        "dose": "0.1% (1ml/l) using 500 l water/ ha",
-        "method": "Foliar spray",
-        "timing": "at 3 Days after inoculation",
-        "source": "ICAR-IIMR at a Glance (2024), p. 20"
+        "product": "Mancozeb (Indofil M-45)",
+        "dose": "2.5 g/L of water",
+        "method": "foliar application",
+        "timing": "",
+        "source": "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 143"
+      },
+      {
+        "product": "Bavistin + Captan",
+        "dose": "1:1 ratio@ 2 g/ kg seed",
+        "method": "Seed treatment",
+        "timing": "",
+        "source": "ICAR-IIMR, Maize Production in India- a guide of best sowing practices for maize (2025), p. 2"
+      },
+      {
+        "product": "Thiram 75 WP",
+        "dose": "2 g per kg of seeds",
+        "method": "Seed treatment",
+        "timing": "before sowing",
+        "source": "ICAR-IIMR, Disease Management in Maize- a practical guide for healthy crops (2025), p. 2"
+      },
+      {
+        "product": "Captan 50 WP",
+        "dose": "2 g per kg of seeds",
+        "method": "Seed treatment",
+        "timing": "before sowing",
+        "source": "ICAR-IIMR, Disease Management in Maize- a practical guide for healthy crops (2025), p. 2"
+      },
+      {
+        "product": "Hexaconazole 5 EC",
+        "dose": "1 ml per liter of water",
+        "method": "Spray",
+        "timing": "immediately after appearance of the disease symptoms. Repeat spray after 15 days if required.",
+        "source": "ICAR-IIMR, Disease Management in Maize- a practical guide for healthy crops (2025), p. 2"
+      }
+    ],
+    "etl": "",
+    "sources": [
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 143",
+      "ICAR-IIMR, Maize Production in India- a guide of best sowing practices for maize (2025), p. 2",
+      "ICAR-IIMR, Disease Management in Maize- a practical guide for healthy crops (2025), p. 2",
+      "ICAR-IIMR At a Glance (2026), p. 16"
+    ],
+    "verified": false,
+    "blocked": [
+      "benomyl, carbendazim and oxycarboxin"
+    ],
+    "rejected_entries": [
+      "Bavistin + Captan  Seed treatment; use in 1:1 ratio Before sowing",
+      "Maneb 2.5-4.0 g/L water Spray 2-4 times at 8-10 days intervals",
+      "डाइफेनोकोनाजोल 25 ई.सी. 2.5 मिलीग्राम/लीटर पानी छिड़काव टर्सीकम पत्ती अंगमारी के पहले लक्षण दिखते ही",
+      "मैन्कोजेब एक लीटर पानी में 2.5 से 4 ग्राम छिड़काव 8-10 दिन के अन्तराल पर"
+    ],
+    "from_card": true
+  },
+  "charcoal_rot": {
+    "causal_organism": "Macrophomina phaseolina and Fusarium verticillioides",
+    "cultural": [
+      "Organic soil amendments are described as effective in reducing disease severity.",
+      "Apply a higher potash dose (80 kg K/ha) and maintain high soil moisture during the flowering stage.",
+      "Avoid water stress especially during the flowering and grain filling stages.",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Charcoal rot (post-flowering stalk rot) for your state/zone; ask your KVK or the state agriculture department for the current list.",
+      "Ploughing the field deeply during April and May, with 15-day intervals, helps to bury the infected plant debris.",
+      "Remove and burn the infected crop residues from the field",
+      "Crop rotation with non-host crops"
+    ],
+    "biological": [
+      "Seed treatment with 25g PSB (Pseudomonas striata H-21) and 6 g Trichoderma harzianum per kg seeds before sowing.",
+      "Seed treatment with Trichoderma harzianum @ 6 g/kg seeds before sowing.",
+      "Seed treatment with Trichoderma harzianum @ 6 g/kg before sowing.",
+      "डुबाई से पहलेबीजों को ट्राइकोडर्मा हरजियानम के साथ 6 ग्राम/किलो ग्राम की दर से उपचारित करें।"
+    ],
+    "chemical": [
+      {
+        "product": "Thiram Flo 40 FS",
+        "dose": "5 ml per kg seeds",
+        "method": "Seed treatment",
+        "timing": "before sowing",
+        "source": "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2026), p. 14"
+      },
+      {
+        "product": "azoxystrobin 18.2% w/w + difenoconazole 11.4% w/w SC (Amistar Top 325 SC)",
+        "dose": "0.10%",
+        "method": "Sprayed",
+        "timing": "at 30 DAS or disease initiation and repeated after 15 days",
+        "source": "ICAR-IIMR At a Glance (2026), p. 16"
+      },
+      {
+        "product": "Bavistin + Captan",
+        "dose": "in 1:1 ratio @ 2.0 g/kg seed",
+        "method": "Seed treatment",
+        "timing": "",
+        "source": "ICAR-IIMR, Maize Production for Food, Feed and Fodder (2019), p. 17"
+      },
+      {
+        "product": "Sheethmar (Validamycin)",
+        "dose": "2.7 ml/litre water",
+        "method": "Spray",
+        "timing": "",
+        "source": "ICAR-IIMR, Maize Production for Food, Feed and Fodder (2019), p. 17"
+      }
+    ],
+    "etl": "",
+    "sources": [
+      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2026), p. 14",
+      "ICAR-IIMR At a Glance (2026), p. 16",
+      "ICAR-IIMR, Maize Production for Food, Feed and Fodder (2019), p. 17",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 133"
+    ],
+    "verified": false,
+    "blocked": [],
+    "rejected_entries": [
+      "थाइरमफलो 40 एफएस 5 मिलीलीटर/किलो ग्राम बीजों को उपचारित करें डुबाई से पहले"
+    ],
+    "from_card": true
+  },
+  "fusarium_stalk_rot": {
+    "causal_organism": "Fusarium spp.",
+    "cultural": [
+      "Organic soil amendments are described as effective in reducing disease severity.",
+      "If stalk rot present, harvesting early reduces ear loss",
+      "Field sanitation destruction of previous crop debris completely and deep ploughing.",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Fusarium stalk rot (post-flowering stalk rot) for your state/zone; ask your KVK or the state agriculture department for the current list.",
+      "Apply balanced dose of fertilizers, with a low dose of nitrogen and high dose of potassium.",
+      "Complete destruction of previous crop debris by deep ploughing during April and May at 15-day intervals.",
+      "Crop rotation with non-host crops."
+    ],
+    "biological": [
+      "Seed Treatment of 6 g tabuconazole +20 g Trichoderma chalk formulation + 100 g dung ash. Mix all with seed thoroughly in a plastic container or steel container by shaking it well.",
+      "FYM- 100 kg +2.5 Kg Trichoderma chalk powder and slightly wet + Incubate it for 15-20 days and after green growth of Trichoderma, mix it with 500 kg FYM + Vermicompost 100 kg + 10 Kg ash of dung. Apply at the time of seed sowing as prophylactic measure.",
+      "एफआईएम – 100 किलोग्राम + 2.5 किलोग्राम ट्राइकोडर्मा चाक पाउडर को पानी से नाप करके इसे 15-20 दिनों के लिए किसी छायादार स्थान पर रखें। ट्राइकोडर्मा के हरे विकास के बाद, इसे 500 किलोग्राम एफआईएम वर्मीकम्पोस्ट 100 किलोग्राम + 10 किलोग्राम गोबर की राख के साथ मिलाएं। इसे रोग निरोधी उपाय के रूप में बीज बुवाई के समय लागू करें।",
+      "बीज उपचार : 6 ग्राम टैबकोनाजोल+ 20 ग्राम ट्राइकोडर्मा चाक फॉर्मूलेशन + 100 ग्राम गोबर राख का उपयोग करें।"
+    ],
+    "chemical": [
+      {
+        "product": "carbendazim",
+        "dose": "6 g carbendazim/kg seed",
+        "method": "Seed Treatment",
+        "timing": "",
+        "source": "ICAR-IIMR, Maize Diseases and their Management (2024), p. 1"
+      },
+      {
+        "product": "Tebuconazole",
+        "dose": "2 g/L solution",
+        "method": "second spray",
+        "timing": "at 55 days after sowing, if the disease severity is more",
+        "source": "ICAR-IIMR, Maize Diseases and their Management (2024), p. 1"
+      },
+      {
+        "product": "carbendazim 12% + mancozeb 62.7%",
+        "dose": "2 g/L",
+        "method": "Foliar Spray; thoroughly covering entire foliage",
+        "timing": "after 40 and 55 days after sowing or immediately after symptom appearance",
+        "source": "ICAR-IIMR, Maize Diseases and their Management (2024), p. 1"
+      },
+      {
+        "product": "Tebuconazole + Trichoderma chalk formulation + Dung ash",
+        "dose": "6 g Tabuconazole +20 g Trichoderma chalk formulation +100 g Dung ash",
+        "method": "Seed Treatment; Mix all with seed thoroughly in a plastic container or steel container by shaking it well",
+        "timing": "prophylactic measure",
+        "source": "ICAR-IIMR, Manual of Hybrid Seed Production Technology in Maize (2018), p. 47"
+      }
+    ],
+    "etl": "",
+    "sources": [
+      "ICAR-IIMR, Maize Diseases and their Management (2024), p. 1",
+      "ICAR-IIMR, Manual of Hybrid Seed Production Technology in Maize (2018), p. 47",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 133",
+      "ICAR-IIMR, Disease Management in Maize- a practical guide for healthy crops (2025), p. 2"
+    ],
+    "verified": false,
+    "blocked": [],
+    "rejected_entries": [
+      "कार्बेन्डाजिम  बीज उपचार",
+      "कार्बेन्डाजिम 12% + मैन्कोजेब 62.7%  पूरे पत्ते पर अच्छी तरह से छिड़काव बुवाई के 40 और 55 दिनों के बाद या लक्षण दिखने के तुरंत बाद",
+      "टैबकोनाजोल 2 ग्राम प्रति लीटर घोल का छिड़काव यदि बुवाई के 50 दिनों के बाद रोग की गंभीरता अधिक है, तो बुवाई के 55 दिनों के बाद"
+    ],
+    "from_card": true
+  },
+  "banded_leaf_sheath_blight": {
+    "causal_organism": "R. Solani",
+    "cultural": [
+      "Leaf striping of lower 2–3 leaves with sheaths at ~40-45 DAS is effective in managing BLSB.",
+      "Seed treatment with salicylic acid (100 ppm).",
+      "Crop rotation",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Banded leaf and sheath blight (BLSB) for your state/zone; ask your KVK or the state agriculture department for the current list.",
+      "Lower leaf stripping and clean cultivation practices have been introduced for managing banded leaf and sheath blight disease in maize.",
+      "The genetic variability for resistance to banded leaf and sheath blight and bacterial stalk rot has been found to be limited which puts limitation on resistance breeding programme.",
+      "By adopting well-planned crop rotation strategies, farmers can reduce dependency on chemical treatments, improve soil fertility, and maintain long-term agricultural productivity."
+    ],
+    "biological": [
+      "Soil amendment with Trichoderma-enriched FYM @ 6 t/acre.",
+      "neem leaf extract @ 1% spray at 15 days interval of fungicide spray",
+      "Use IDM module, soil amended with Trichoderma harzianum formulation @ 6 t/acre farm yard manure",
+      "Trichoderma harzianum formulation @ 6t/acre Farm yard manure"
+    ],
+    "chemical": [
+      {
+        "product": "azoxystrobin 18.2% w/w + difenoconazole 11.4% w/w SC",
+        "dose": "1 ml/l water",
+        "method": "Foliar application",
+        "timing": "on first disease symptom appearance",
+        "source": "ICAR-IIMR At a Glance (2026), p. 16"
       },
       {
         "product": "Bavistin + Captan in 1:1 ratio",
         "dose": "2.0 g kg-1 seed",
         "method": "Seed treatment",
         "timing": "before sowing",
-        "source": "Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 44"
+        "source": "ICAR-IIMR, Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 44"
       },
       {
         "product": "Sheethmar (Validamycin)",
         "dose": "2.7 ml/l water",
         "method": "foliar spray",
         "timing": "",
-        "source": "Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 77"
+        "source": "ICAR-IIMR, Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 77"
       }
     ],
     "etl": "",
     "sources": [
-      "ICAR-IIMR, ICAR-IIMR at a Glance (2024), p. 20",
-      "ICAR-IIMR, Maize Diseases and their Management (2024), p. 2",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 21",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 28"
+      "ICAR-IIMR At a Glance (2026), p. 16",
+      "ICAR-IIMR, Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 44",
+      "ICAR-IIMR, Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 77",
+      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2026), p. 14"
     ],
     "verified": false,
+    "blocked": [],
     "rejected_entries": [
-      "Rhizolex 50 WP @ 10 g/10 L of water",
-      "राइजोलेक्स 50 डब्ल्यू पी 10 ग्राम/10 लीटर पानी",
-      "राइजोलेक्स 50 डब्ल्यू. जी 10 ग्राम प्रति 10 लीटर पानी"
+      "Azoxystrobin 18.2% w/w + Difenoconazole 11.4% w/w SC 0.1% (1ml/l) using 500 l water/ ha Foliar spray at 3 Days after inoculation",
+      "Rhizolex 50 WP @ 10 g/10 L of water Foliar spray at first appearance of disease",
+      "Salicylic acid (100 ppm) seed treatment",
+      "Salicylic acid 100 ppm Seed treatment",
+      "राइजोलेक्स 50 डब्ल्यू पी 10 ग्राम/10 लीटर पानी पूर्णीय छिड़काव",
+      "राइजोलेक्स 50 डब्ल्यू. जी 10 ग्राम प्रति 10 लीटर पानी छिड़काव 30 से 40 दिन की फसल पर"
     ],
-    "blocked": []
+    "from_card": true
   },
   "fall_armyworm": {
     "causal_organism": "Spodoptera frugiperda (J.E.Smith)",
     "cultural": [
-      "Grow hybrids reported as resistant or moderately resistant: IMH 225, IMH 226, IMH 228, IMH 222, IMH 224.",
-      "Moderately resistance to Fall Armyworm",
-      "PMH1-LP showed similar resistance (R) reaction as that of original hybrid PMH 1 to Fall armyworm.",
-      "ISCH 601 showed resistance (R) reaction to FAW in NHZ and moderately resistant in northeastern plains zone (NEPZ).",
-      "ISCH 601 showed moderate resistence to fall armyworm across all zones of India basis.",
-      "Monitor the FAW population using pheromone traps; 4 traps are to be installed in any one acre of the first planted crop in a contiguous maize field.",
-      "Avoid staggered sowing of maize particularly sweet corn..",
-      "Installation of pheromone traps @8-10 per acre."
+      "Adoption of IPM Module comprising the installation of pheromone traps @ 4/acre + erection of bird perches @ 10/acre",
+      "Trap cropping with napier grass or pulses like pigeonpea, cowpea etc;",
+      "pheromone traps @ 4/acre.",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Fall armyworm for your state/zone; ask your KVK or the state agriculture department for the current list.",
+      "Trap cropping with napier grass; pheromone traps @ 4/acre.",
+      "Trap cropping with napier grass",
+      "Visit the field 10-12 days after spray to see the reappearance of the FAW, if needed spray another chemical and so on."
     ],
     "biological": [
-      "Release of Telenomus remus or Trichogramma pretiosum @ 50,000/ac at weekly intervals (soon after observation of egg masses in the field).",
-      "Whorl application of Metarhizium or Beauveria or Nomuraea @ 5 g/liter for control of early instars is recommended.",
-      "Whorl application of Neem formulation (Azadirachtin, 1500ppm) @ 5 ml /l or one lit/acre (to avoid egg laying and to kill the eggs / early instar larvae).",
-      "Biopesticides were distributed by ICAR-IIMR to AICRP Entomology Centres under Peninsular Zone for the management of FAW.",
-      "In situ protection of natural enemies, and erection of bird perches etc. are conservation biocontrol options.",
-      "Augmentative release of parasitoids and applications of microbial and botanical pesticide formulations.",
-      "Install pheromone traps @ 4/acre soon after sowing and monitor moth catches.",
-      "If monitoring indicates more than one moth/trap/day install pheromone traps @ 15/acre for mass trapping [Note: For success of mass trapping go for community action]."
+      "spray with azadirachtin 1500 ppm @ 5ml/l",
+      "spray application of Metarhizium anisopliae formulation @ 5 g/liter",
+      "Bacillus thuringiensis var Kurstaki @ 2 g/l",
+      "Metarhizium anisopliae, Metarhizium rileyi (Nomuraea rileyi), Beauveria bassiana, @ 5 g/l"
     ],
     "chemical": [
       {
-        "product": "Emamectin benzoate 5 SG",
-        "dose": "0.4.g/l",
-        "method": "",
-        "timing": "at initial stage of damage",
-        "source": "ICAR-IIMR at a Glance (2024), p. 21"
+        "product": "Chlorantraniliprole 18.5 SC",
+        "dose": "0.4 ml/liter (80 ml/acre)",
+        "method": "spray application",
+        "timing": "",
+        "source": "ICAR-IIMR At a Glance (2026), p. 17"
       },
       {
         "product": "Spinetoram 11.7% w/w SC",
         "dose": "0.5ml/l",
-        "method": "",
-        "timing": "at initial stage of damage",
-        "source": "ICAR-IIMR at a Glance (2024), p. 21"
-      },
-      {
-        "product": "Novaluran 5.25% + Emamectin benzoate 0.9% w/w SC",
-        "dose": "2ml/l",
-        "method": "",
-        "timing": "at initial stage of damage",
-        "source": "ICAR-IIMR at a Glance (2024), p. 21"
-      },
-      {
-        "product": "Flubendamide 480 SC",
-        "dose": "0.3ml/l",
-        "method": "",
-        "timing": "at initial stage of damage",
-        "source": "ICAR-IIMR at a Glance (2024), p. 21"
-      },
-      {
-        "product": "Chlorantraniliprole 18.5 SC",
-        "dose": "5 ml/kg sand",
-        "method": "Sand + insecticide",
-        "timing": "",
-        "source": "ICAR-IIMR at a Glance (2024), p. 21"
-      }
-    ],
-    "etl": "First spray after observation of one moth/trap/day or 5% FAW infestation on trap crop or main crop.",
-    "sources": [
-      "ICAR-IIMR, ICAR-IIMR at a Glance (2024), p. 21",
-      "ICAR-IIMR, ICAR-IIMR at a Glance (2024), p. 23",
-      "ICAR-IIMR, Insect Pests of Maize & their Management (2024), p. 2",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 13"
-    ],
-    "verified": false,
-    "rejected_entries": [
-      "AzaDachtin 1500 ppm 5 ml/liter water",
-      "Cyantraniliprole 19.8% +",
-      "Thiodicarb 75% WP",
-      "ZC 0.5ml/l",
-      "emamectin benzoate",
-      "insecticidal sprays",
-      "एज़ाडिराक्टिन 1500पीपीएम 5मिली/लीटर पानी",
-      "एजीडक्टिव 1500 पीपीएम @ 5 मिली / लीटर",
-      "क्लोथियनिडिन 18.5 एससीसी @ 0.4 मिली / लीटर पानी",
-      "क्लोथियनिडिन 2 सीसी / लीटर पानी",
-      "क्लोरेन्थानिलप्रोल 18.5 एससी 0.4 मिली/लीटर पानी",
-      "क्लोरेन्थेनिलप्रोल 18.5 एससी 0.4 मिली / लीटर पानी",
-      "डिपेल 8 एल @ 2 मिली / लीटर पानी",
-      "थायोफोस 75% WP 100 ग्राम; 2-3 लीटर पानी में 10 किलो चावल की भूसी और 2 किलो गुड़ मिलायें",
-      "थायोफोस 75% WP आधारित जहरी चारा",
-      "थियामेथोक्सम 12.6%+ लैम्बडा साईहेलोथिन 9.5% जेड सी @ 0.25 मिली / लीटर पानी",
-      "थियामेथोक्साम 12.6% + लैम्ब्डा साईहेलोथ्रिन 9.5% जेड सी 0.25 मिली/लीटर पानी",
-      "थियामेथोक्साम 12.6%+ लैम्बडा साइहेलोथ्रिन 9.5% जेड सी 0.25 मिली / लीटर पानी",
-      "स्पाइनटोरेम 11.7% एस सी 0.5 मिली / लीटर पानी",
-      "स्पाइनटोरेम 11.7% एस सी 0.5 मिली/लीटर पानी",
-      "स्पाइनोट्राम 11.7% एससी @ 0.5 मिली / लीटर पानी"
-    ],
-    "blocked": []
-  },
-  "pink_stem_borer": {
-    "causal_organism": "Sesamia inferens",
-    "cultural": [
-      "Grow hybrids reported as resistant or moderately resistant: IMH 225, IMH 226, IMH 222, IMH 223.",
-      "Collection and destruction of the stubbles.",
-      "Deep summer ploughing (not applicable to conservation agriculture).",
-      "Removal and destruction of dead hearts.",
-      "Removal of infested plants, ploughing the field soon after harvest and collection and burning of stubbles to kill the hibernating larvae and pupae.",
-      "Deep summer ploughing followed by fallowing helps in exposing resting stage of pests.",
-      "Inter-cropping with legume reduces borer incidence; maize-soybean/Maize-Cowpea/ Maize-Green gram are some of the good examples.",
-      "Use of well decomposed farm yard manure (FYM) reduces termite attack."
-    ],
-    "biological": [
-      "Use Trichocards (Trichogramma chilonis) on 15 days old crop @ 3 cards per acre"
-    ],
-    "chemical": [
-      {
-        "product": "chlorantraniliprole 18.5 SC",
-        "dose": "150ml/ha",
         "method": "Spraying",
-        "timing": "when infestation crosses 10%, i.e. 10% of plants show visible leaf feeding damage towards stem of the plant.",
-        "source": "Insect Pests of Maize & their Management (2024), p. 2"
+        "timing": "",
+        "source": "ICAR-IIMR At a Glance (2026), p. 17"
       },
       {
-        "product": "Quinalphos 0.05%",
-        "dose": "0.05%",
-        "method": "sprays",
-        "timing": "two sprays ... 15 days and 35 days after germination",
-        "source": "Rabi Maize – Opportunities and Challenges (2013), p. 20"
+        "product": "Emamectin benzoate 5% SG",
+        "dose": "0.4g/liter (80g/acre)",
+        "method": "Whorl application",
+        "timing": "on 20% plant infestation at 20-25 DAG",
+        "source": "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 97"
+      },
+      {
+        "product": "Cyantraniliprole 19.8%+Thiamethoxam 19.8%",
+        "dose": "6 ml/kg seed",
+        "method": "Seed treatment",
+        "timing": "",
+        "source": "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 96"
+      },
+      {
+        "product": "Novaluron 05.25% + Emamectin Benzoate 0.9% SC",
+        "dose": "3.0 g/ml /ltr. water; 600 /acre",
+        "method": "spray in the whorl of the plant",
+        "timing": "Afterwards, as per needs.",
+        "source": "ICAR-IIMR, Kharif Maize- a comprehensive guide for best yield (2026), p. 1"
+      },
+      {
+        "product": "Flubendiamide 20% WG",
+        "dose": "0.5 g/ml /ltr. water; 100 /acre",
+        "method": "spray in the whorl of the plant",
+        "timing": "Afterwards, as per needs.",
+        "source": "ICAR-IIMR, Kharif Maize- a comprehensive guide for best yield (2026), p. 1"
       }
     ],
-    "etl": "10%, i.e. 10% of plants show visible leaf feeding damage towards stem of the plant.",
+    "etl": "Control measures should be initiated when trap captures exceed one moth per trap per day or when 5% FAW infestation is observed in the field. If 10% or more of plants are infested from the seedling to six-leaf stage, chemical pesticides are warranted.",
     "sources": [
-      "ICAR-IIMR, ICAR-IIMR at a Glance (2024), p. 21",
-      "ICAR-IIMR, Insect Pests of Maize & their Management (2024), p. 2",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 13",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 14"
+      "ICAR-IIMR At a Glance (2026), p. 17",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 97",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 96",
+      "ICAR-IIMR, Kharif Maize- a comprehensive guide for best yield (2026), p. 1"
     ],
     "verified": false,
+    "blocked": [],
     "rejected_entries": [
-      "Trichlorphon 5G or Cabofuran 3G @ 0.5 kg a.i/ha",
-      "कार्बारिल 2.5 ग्राम प्रति लीटर पानी",
-      "फोरेट 10 जी. 40 किग्रा. प्रति है."
+      "AzaDachtin 1500 ppm 5 ml/liter water Spray If infestation is less than 5%",
+      "Azadirachtin 5%  spray",
+      "Azadiractin (1500 ppm) 1 litre/acre at 5ml/litre Spray The first spray should be with 5% neem seed kernel extract (NSKE) or Azadiractin (1500 ppm, 1 litre/acre) at 5ml/litre, applied after detecting one moth per trap per day or 5% FAW infestation on crops.",
+      "Chlorantaniliprole 18.5 SC 5 ml/kg bait Bait + insecticide",
+      "Cyantraniliprole 19.8% +  Seed treatment",
+      "Cyantraniliprole 19.8% + Thiamethoxam 19.8% FS  Seed treatment for initial 20 days",
+      "Cyantraniliprole 19.8% + Thiamethoxam 19.8% FS  Seed treatment protects the crop for initial 20 days",
+      "FAW insecticide  Spraying into the whorl of maize plant",
+      "Thiodicarb 75% WP  Apply as based poison bait Mid-whorl to late-whorl stage (4-7 weeks after emergence) and Late-whorl stage (7 weeks onwards of emergence), if bigger larvae are found feeding inside the whorl",
+      "ZC 0.5ml/l  at initial stage of damage",
+      "chloropyrifos   to protect the maize crops from the attack of fall army worm, stem borer and other fungal pathogens",
+      "cholorantraniliprole 178.5 Sc 0.4 ml/L sprayed spray into whorl of the plant",
+      "copper oxy chloride   to protect the maize crops from the attack of fall army worm, stem borer and other fungal pathogens",
+      "emamectin benzoate  sprayed",
+      "insecticidal sprays  insecticidal applications in leaf whorls need based; based on economic thresholds varying with crop growth stages",
+      "insecticides",
+      "low-dose, high-azadirachtin formulations (e.g., 1500 ppm)  spraying As a first line of defence.",
+      "synthetic pesticide  Spray Repeat the spray if a fresh infestation is there in 20-30% of plants after 12-15 days of the first spray of synthetic pesticide. No synthetic pesticides shall be used after 45 DAG, else use a green-label pesticide or pesticide with the shortest waiting period.",
+      "एजीडक्टिव 1500 पीपीएम @ 5 मिली / लीटर फसल का छिड़काव साप्ताहिक अंतराल पर",
+      "थायोफोस 75% WP 100 ग्राम; 2-3 लीटर पानी में 10 किलो चावल की भूसी और 2 किलो गुड़ मिलायें जहरीले पदार्थ / चुग्गा; गोलियों को शाम के समय पौधों की गोद में डालना खेतों में अनुपयोग से ठीक आठ घंटे पहले थायोफोस मिलायें; बड़े लार्वा गोब के अंदर छुपे हुए पाए जाने पर",
+      "थायोफोस 75% WP आधारित जहरी चारा  पौधों की गोद में डालना यदि बड़े लार्वा गोब के अंदर छुपे हुए पाए जाते हैं"
     ],
-    "blocked": [
-      "Carbofuran 3% G",
-      "Endosulfan (35 EC)",
-      "Endosulfan 35 EC",
-      "Endosulfan 35EC",
-      "carbaryl",
-      "endosulfan (35 EC)"
-    ]
-  },
-  "shoot_fly": {
-    "causal_organism": "Atherigona soccata Rondani; Atherigona naqvii Steyskal; Atherigona orientalis (Schiner)",
-    "cultural": [
-      "Sowing must be completed by first fortnight of February.",
-      "Removal and destruction of dead hearts prevents further spread of the insect.",
-      "Deep summer ploughing followed by fallowing helps in exposing resting stage of pests.",
-      "Inter-cropping with legume reduces borer incidence; maize-soybean/Maize-Cowpea/ Maize-Green gram are some of the good examples.",
-      "Use of well decomposed farm yard manure (FYM) reduces termite attack.",
-      "Plant spacing 75 cm x 20 cm in Kharif and 60 cm x 20 cm in Rabi is recommended.",
-      "Balanced use of fertilizers (NPK 120:60:40) kg/ha and supplement of micronutrient are the some of the key cultural practices recommended.",
-      "Crop rotation system, intercropping and mixed farming help conserve beneficial insects."
-    ],
-    "biological": [
-      "The page recommends attention to biological pest control methods in the region."
-    ],
-    "chemical": [
-      {
-        "product": "imidacloprid 600 FS",
-        "dose": "@ 6 ml/kg seed",
-        "method": "Seed treatment",
-        "timing": "Treated seed should be used with in 14 days of the treatment.",
-        "source": "Insect Pests of Maize & their Management (2024), p. 1"
-      },
-      {
-        "product": "Thiamethoxam 30 FS",
-        "dose": "@ 8.0 ml per kg seed",
-        "method": "Seed treatment",
-        "timing": "Treated seed should be used with in 14 days of the treatment.",
-        "source": "Insect Pests of Maize & their Management (2024), p. 1"
-      },
-      {
-        "product": "Dimethoate 30% EC",
-        "dose": "300 मि.ली. प्रति एकड़",
-        "method": "स्प्रे",
-        "timing": "",
-        "source": "मक्का: आलू अन्त – फसल उत्पादन तकनीक (2023), p. 4"
-      },
-      {
-        "product": "Fipronil",
-        "dose": "4 ml/kg",
-        "method": "",
-        "timing": "",
-        "source": "Baby Corn in India (2011), p. 12"
-      },
-      {
-        "product": "इमिडाक्लोप्रिड फिप्रोनील (Imidacloprid Fipronil)",
-        "dose": "4 ग्राम / किलो ग्राम बीज; 4 मिली लीटर / किलो ग्राम बीज (4 g/kg seed; 4 ml/liter seed)",
-        "method": "बीज उपचार",
-        "timing": "",
-        "source": "मध्य प्रदेश में मक्का/लोबिया/मक्का-लोबिया–आलू फसल चक्र में पोषक तत्व प्रबंधन (2021), p. 3"
-      }
-    ],
-    "etl": "",
-    "sources": [
-      "ICAR-IIMR, Insect Pests of Maize & their Management (2024), p. 1",
-      "ICAR-IIMR, Speciality Maize Cultivation Practices for Livelihood Security (2024), p. 2",
-      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2024), p. 15",
-      "ICAR-IIMR, मक्का में लगने वाले प्रमुख रोग एवं कीटों का प्राकृतिक तथा जैविक विधि से नियंत्रण (2024), p. 1"
-    ],
-    "verified": false,
-    "rejected_entries": [
-      "Imidachlorpid 6.0 ml kg-1 seed",
-      "Imidachlorpit 4.0 g kg-1 seed",
-      "Methyl demeton 25% EC 400 मि.ली. प्रति एकड़",
-      "Thiomethoxam 30 FS 8ml/kg seed",
-      "gaucho 600FS 6.0 ml/ kg seed",
-      "फिप्रोनिल 4 मिलीलीटर/प्रति किलो ग्राम बीज"
-    ],
-    "blocked": [
-      "carbaryl",
-      "carbofuran",
-      "carbofuran 10 per cent",
-      "endosulfan (35 EC)"
-    ]
+    "from_card": true
   },
   "stem_borer": {
-    "causal_organism": "Chilo partellus",
+    "causal_organism": "Chilo partellus (Swinhoe)",
     "cultural": [
-      "Grow hybrids reported as resistant or moderately resistant: IMH 225, IMH 226, IMH 222, IMH 224.",
-      "Destruction of the stubbles.",
-      "Deep summer ploughing (not applicable to conservation agriculture).",
-      "Planting of 2-3 rows of Napier grass as trap crop in field boundary.",
-      "Inter-crop maize with cowpea in 2:1 ratio.",
-      "Removal and destruction of dead hearts.",
-      "IMH 221 has shown tolerance to Chilo partellus insect in the AICRP as well as station trials of maize.",
-      "Moderately resistance to Chilo partellus"
+      "Trichomes were reported to inhibit oviposition by the spotted stem borer.",
+      "Collection and destruction of stubbles, which are left in the field or heaped in one corner, as these serve as a hibernation source.",
+      "Deep ploughing after harvesting is also helpful.",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Spotted stem borer (Chilo partellus) for your state/zone; ask your KVK or the state agriculture department for the current list.",
+      "Agronomic manipulation like sowing dates, intercropping with napier, bajra and pulses sown as a trap crop, optimum seed and fertilizer rate, can be incorporated for integrated management of borer larvae.",
+      "Collection and destruction of the stubbles",
+      "Deep summer ploughing (not recommended under conservation agriculture)"
     ],
     "biological": [
-      "Two releases of Trichogramma chilonis 8 cards/ha (1,50,000 parasitized eggs/ha) at 7 and 15 days after germination.",
+      "Trichogramma chilonis parasitized eggs of Corcyra cephalonica @ 40,000 eggs per acre. First release on 10 days old crop and second one week after first release.",
+      "Two releases of Trichogramma chilonis 8 cards/ha (1,50,000 parasitized eggs/ha) at 7 and 15 days after germination",
       "Release of egg parasitoid, Trichogramma chilonis @ 8 cards per ha twice i.e., at 12 and 22 days after germination.",
-      "Cotesia flavipes is the dominant and most widely distributed larval parasitoid.",
-      "Release of 8 trico cards (Trichogramma chilonis) per ha at 10 & 17days after germination.",
-      "Trichogramma egg parasite against eggs of maize stem borer.",
-      "Trichogramma, 50,000/ha - 6 releases Starting at 45 days",
-      "Use Trichocards (Trichogramma chilonis) on 15 days old crop @ 3 cards per acre",
-      "The page recommends attention to biological pest control methods in the region."
+      "Cotesia flavipes is the dominant and most widely distributed larval parasitoid."
     ],
     "chemical": [
       {
         "product": "Chlorantraniliprole 18.5 SC",
-        "dose": "150ml/ha",
-        "method": "Spraying",
-        "timing": "immediately when infestation reaches 10% of plants, i.e. 10% of plants show visible leaf feeding damage.",
-        "source": "Insect Pests of Maize & their Management (2024), p. 2"
+        "dose": "0.4 ml/liter",
+        "method": "spray",
+        "timing": "If infestation crosses 10%.",
+        "source": "ICAR-IIMR, Kharif Maize- a comprehensive guide for best yield (2026), p. 1"
+      },
+      {
+        "product": "Deltamethrin 2.8 EC",
+        "dose": "80 ml/acre",
+        "method": "Need based application; in 60 litres of water per acre.",
+        "timing": "Spray at 14-21 days old crop is also recommended for the same.",
+        "source": "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 123"
       },
       {
         "product": "Dimethoate 30% EC",
-        "dose": "250 मि.ली. प्रति एकड़",
+        "dose": "250 ml per acre",
         "method": "स्प्रे",
         "timing": "",
-        "source": "मक्का: आलू अन्त – फसल उत्पादन तकनीक (2023), p. 4"
+        "source": "ICAR-IIMR, मक्का: आलू अन्त – फसल उत्पादन तकनीक (2023), p. 4"
       }
     ],
-    "etl": "10% of plants, i.e. 10% of plants show visible leaf feeding damage.",
+    "etl": "10% infestation",
     "sources": [
-      "ICAR-IIMR, Insect Pests of Maize & their Management (2024), p. 2",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 13",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 14",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 17"
+      "ICAR-IIMR, Kharif Maize- a comprehensive guide for best yield (2026), p. 1",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 123",
+      "ICAR-IIMR, मक्का: आलू अन्त – फसल उत्पादन तकनीक (2023), p. 4",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 114"
     ],
     "verified": false,
-    "rejected_entries": [
-      "Carboryl 500 gm in 500 litre water",
-      "Carboryl 750 gm in 700-800 litre water",
-      "Fort 106",
-      "chloropyrifos",
-      "copper oxy chloride",
-      "insecticides",
-      "recommended insecticides",
-      "इन्डोसुल्फान 2 मिली (35 ई.सी.) 2 मिली प्रति लीटर पानी",
-      "कार्बरिल (85% वेटेवल पाउडर) 2.5 ग्राम प्रति लीटर पानी"
-    ],
     "blocked": [
       "Carbaryl or Cypermethrin",
       "Carbofuran 3% G",
@@ -512,308 +483,129 @@
       "Endosulfan 35EC",
       "carbaryl",
       "endosulfan (35 EC)"
-    ]
-  },
-  "charcoal_rot": {
-    "causal_organism": "Macrophomina phaseolina",
-    "cultural": [
-      "Grow hybrids reported as resistant or moderately resistant: IMH 225, IMH 226, IMH 228, IMH 222, IMH 223, IMH 224.",
-      "Ploughing the field deeply during April and May, with 15-day intervals, helps to bury the infected plant debris.",
-      "Remove and burn the infected crop residues from the field",
-      "Avoid water stress especially during the flowering and grain filling stages.",
-      "Grow maize hybrids that are recommended for their resistance or tolerance to charcoal rot.",
-      "Crop rotation with non-host crops",
-      "IMH 227 hybrid is moderately resistant to Charcoal rot.",
-      "DMRH 1308 is tolerant to charcoal rot."
     ],
-    "biological": [
-      "Seed treatment with Trichoderma harzianum @ 6 g/kg before sowing.",
-      "Seed treatment with 25g PSB (Pseudomonas striata H-21) and 6 g Trichoderma harzianum per kg seeds before sowing."
-    ],
-    "chemical": [
-      {
-        "product": "Thiram Flo 40 FS",
-        "dose": "5 ml/kg seeds",
-        "method": "Seed treatment",
-        "timing": "before sowing",
-        "source": "Maize Diseases and their Management (2024), p. 1"
-      },
-      {
-        "product": "Bavistin + Captan",
-        "dose": "in 1:1 ratio @ 2.0 g/kg seed",
-        "method": "Seed treatment",
-        "timing": "",
-        "source": "Maize Production for Food, Feed and Fodder (2019), p. 17"
-      },
-      {
-        "product": "Sheethmar (Validamycin)",
-        "dose": "@ 2.7 ml/litre water",
-        "method": "Spray",
-        "timing": "",
-        "source": "Maize Production for Food, Feed and Fodder (2019), p. 17"
-      }
-    ],
-    "etl": "",
-    "sources": [
-      "ICAR-IIMR, Maize Diseases and their Management (2024), p. 1",
-      "ICAR-IIMR, Maize Diseases and their Management (2024), p. 2",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 13",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 14"
-    ],
-    "verified": false,
-    "blocked": [],
-    "rejected_entries": []
-  },
-  "fusarium_stalk_rot": {
-    "causal_organism": "Fusarium verticillioides",
-    "cultural": [
-      "Grow hybrids reported as resistant or moderately resistant: IMH 225, IMH 226, IMH 222, IMH 223, IMH 224.",
-      "Complete destruction of previous crop debris by deep ploughing during April and May at 15-day intervals.",
-      "Crop rotation with non-host crops.",
-      "Remove and burn the infected crop residues from the field.",
-      "Apply a balanced dose of fertilizers, with a low dose of nitrogen and a high dose of potassium.",
-      "If stalk rot is present in the field, harvesting the crop early can help minimize ear loss and reduce the spread of the disease.",
-      "Avoid water stress during the flowering stage by providing adequate irrigation.",
-      "Grow maize hybrids that are recommended for their resistance or tolerance to FSR."
-    ],
-    "biological": [
-      "Seed Treatment of 6 g tabuconazole +20 g Trichoderma chalk formulation + 100 g dung ash. Mix all with seed thoroughly in a plastic container or steel container by shaking it well.",
-      "FYM- 100 kg +2.5 Kg Trichoderma chalk powder and slightly wet + Incubate it for 15-20 days and after green growth of Trichoderma, mix it with 500 kg FYM + Vermicompost 100 kg + 10 Kg ash of dung. Apply at the time of seed sowing as prophylactic measure.",
-      "एक हेक्टेयर खेत के ट्राईकोडर्मा संबंधित गोबर खाद द्वारा भूमि उपचार हेतु 2 टन गोबर खाद में एक किलो ट्राईकोडर्मा फार्मुलेशन मिलाएं। नमी हेतु पानी छिड़कें तथा अच्छी तरह से मिलाकर खाद के ढेर को प्लास्टिक तिरपाल से ढक दें। 20-25 दिनों पश्चात् ट्राईकोडर्मा संबंधित गोबर खाद को खेत में बिखेरें।",
-      "ट्राईकोडर्मा फार्मुलेशन 8-10 ग्राम/किलो बीज की दर से बीजोपचार कर बुवाई करें।",
-      "बुवाई के 50 दिन पश्चात् मकका की कतारों में ट्राईकोडर्मा फार्मुलेशन 10 ग्राम/लीटर पानी में घोलकर मकका की कतारों में ड्रेनिंग करें।",
-      "बुवाई के समय 10 ग्राम/कि.ग्रा. एफ.वाई.एम. के साथ ट्रायकोडर्मा हार्जियानम फॉर्मूलेशन 2.0 प्रतिशत डब्लूपी का पंक्तियों में अनुप्रयोग करें।"
-    ],
-    "chemical": [
-      {
-        "product": "carbendazim",
-        "dose": "6 g carbendazim/kg seed",
-        "method": "Seed Treatment",
-        "timing": "",
-        "source": "Maize Diseases and their Management (2024), p. 1"
-      },
-      {
-        "product": "tabuconazole",
-        "dose": "6 g tabuconazole",
-        "method": "Seed Treatment; mix with Trichoderma chalk formulation and dung ash and mix all with seed thoroughly",
-        "timing": "",
-        "source": "Maize Diseases and their Management (2024), p. 1"
-      },
-      {
-        "product": "carbendazim 12% + mancozeb 62.7%",
-        "dose": "2 g/L",
-        "method": "Foliar Spray; thoroughly covering entire foliage",
-        "timing": "after 40 and 55 days after sowing or immediately after symptom appearance",
-        "source": "Maize Diseases and their Management (2024), p. 1"
-      },
-      {
-        "product": "Tabuconazole + Trichoderma chalk formulation + Dung ash",
-        "dose": "6 g Tabuconazole +20 g Trichoderma chalk formulation +100 g Dung ash",
-        "method": "Seed Treatment; Mix all with seed thoroughly in a plastic container or steel container by shaking it well",
-        "timing": "prophylactic measure",
-        "source": "Manual of Hybrid Seed Production Technology in Maize (2018), p. 47"
-      }
-    ],
-    "etl": "",
-    "sources": [
-      "ICAR-IIMR, Maize Diseases and their Management (2024), p. 1",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 13",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 14",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 17"
-    ],
-    "verified": false,
     "rejected_entries": [
-      "कार्बेन्डाजिम",
-      "कार्बेन्डाजिम 12% + मेन्कोजेब 63% 2 ग्राम/लीटर पानी"
+      "Carboryl 500 gm in 500 litre water Application of insecticide in the central whorl of plant Ist spray; after 10 days of germination",
+      "Carboryl 750 gm in 700-800 litre water Application in the central whorl of plant IInd spray; after 20 days of germination, if required",
+      "Chlorantraniliprole 18.5 SC  spray When infestation crosses 10%",
+      "Fort 106  Whorl application; spraying should be done in the whorl",
+      "chloropyrifos   to protect the maize crops from the attack of fall army worm, stem borer and other fungal pathogens",
+      "copper oxy chloride   to protect the maize crops from the attack of fall army worm, stem borer and other fungal pathogens",
+      "insecticides",
+      "insecticides  Apply",
+      "insecticides  applying insecticides",
+      "recommended insecticides  Spray at 7-10 days interval",
+      "इन्डोसुल्फान 2 मिली (35 ई.सी.) 2 मिली प्रति लीटर पानी घोलकर छिड़काव करना चाहिए या गोभ में उचित जगह पर",
+      "कार्बफ्यूरान 3 जी 20 कि.ग्रा. प्रति हे० 500-600 लीटर पानी में घोलकर छिड़काव",
+      "कार्बरिल (85% वेटेवल पाउडर) 2.5 ग्राम प्रति लीटर पानी छिड़काव पौधे के गोभ (केंद्रीय भाग) में बीज जमने के 10 दिन पश्चात्",
+      "क्यूनालफास 25 प्रतिशत ई०सी० 1.50 लीटर प्रति हे० 500-600 लीटर पानी में घोलकर छिड़काव",
+      "डाईमेथोएट 30 प्रतिशत ई०सी० 1.0 ली० प्रति हे० 500-600 लीटर पानी में घोलकर छिड़काव",
+      "फोरेट 10 जी० 20 कि.ग्रा० प्रति हे० 500-600 लीटर पानी में घोलकर छिड़काव"
     ],
-    "blocked": []
+    "from_card": true
+  },
+  "pink_stem_borer": {
+    "causal_organism": "Sesamia inferens Walker",
+    "cultural": [
+      "DIMBOA, the major hydroxamic acid, and its degradation products, MBOA and HMBOA, were negatively associated with pink stem borer.",
+      "Cell wall-bound p-CA and FA also contribute resistance to PSB infesting maize.",
+      "Deep summer ploughing results in exposing the hibernating larvae inside the soil.",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Pink stem borer (Sesamia inferens) for your state/zone; ask your KVK or the state agriculture department for the current list.",
+      "Removal of harvested stubbles and infested plants is also helpful.",
+      "Removal and destruction of dead hearts",
+      "Collection and destruction of the stubbles"
+    ],
+    "biological": [
+      "Use Trichocards (Trichogramma chilonis) on 15 days old crop @ 3 cards per acre"
+    ],
+    "chemical": [
+      {
+        "product": "Chlorantraniliprole 18.5% SC",
+        "dose": "60 ml per acre",
+        "method": "",
+        "timing": "between 15-18 days after sowing",
+        "source": "ICAR-IIMR, Speciality Maize Cultivation Practices for Livelihood Security (2024), p. 2"
+      },
+      {
+        "product": "Quinalphos 0.05%",
+        "dose": "0.05%",
+        "method": "sprays",
+        "timing": "two sprays ... 15 days and 35 days after germination",
+        "source": "ICAR-IIMR, Rabi Maize – Opportunities and Challenges (2013), p. 20"
+      }
+    ],
+    "etl": "10%, i.e. 10% of plants show visible leaf feeding damage towards stem of the plant.",
+    "sources": [
+      "ICAR-IIMR, Speciality Maize Cultivation Practices for Livelihood Security (2024), p. 2",
+      "ICAR-IIMR, Rabi Maize – Opportunities and Challenges (2013), p. 20",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 115",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 123"
+    ],
+    "verified": false,
+    "blocked": [
+      "Carbofuran 3% G",
+      "Endosulfan (35 EC)",
+      "Endosulfan 35 EC",
+      "Endosulfan 35EC",
+      "carbaryl",
+      "endosulfan (35 EC)"
+    ],
+    "rejected_entries": [
+      "Trichlorphon 5G or Cabofuran 3G @ 0.5 kg a.i/ha application 20 days after germination followed by second application 20 days after first recommendation",
+      "कार्बारिल 2.5 ग्राम प्रति लीटर पानी छिड़काव बुवाई के 20-25 दिन बाद",
+      "फोरेट 10 जी. 40 किग्रा. प्रति है. बुवाई के समय प्रयोग करें बुवाई के समय"
+    ],
+    "from_card": true
   },
   "bacterial_stalk_rot": {
     "causal_organism": "Dickeya zeae",
     "cultural": [
-      "As soon as disease symptoms are noticed, remove and destroy the infected plants.",
-      "Maintaining adequate drainage is essential to prevent water logging and excessive soil moisture.",
-      "Growing of resistant or tolerant maize hybrids to bacterial stalk rot.",
-      "Practice crop rotation with non-host crops.",
-      "Wounds and injuries can provide entry points for the bacteria, increasing the likelihood of infection. Therefore, Proper handling and management practices should be followed to minimize mechanical injury to maize plants.",
-      "Deep ploughing",
-      "Crop rotation",
-      "Maintain proper moisture during ﬂowering"
+      "Keep fields well drained and do not allow water to stagnate.",
+      "Ridge sowing should be preferred to flat sowing in disease-prone areas of Punjab.",
+      "Avoid dense planting.",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Bacterial stalk rot for your state/zone; ask your KVK or the state agriculture department for the current list.",
+      "The genetic variability for resistance to banded leaf and sheath blight and bacterial stalk rot has been found to be limited which puts limitation on resistance breeding programme.",
+      "Remove and destroy the infected plants; Crop rotation with non-host crops.",
+      "Maintaining adequate drainage is essential to prevent water logging and excessive soil moisture."
     ],
     "biological": [],
     "chemical": [
       {
-        "product": "bleaching powder (calcium hypochlorite)",
-        "dose": "1.5 grams per 15 liters of water",
-        "method": "Drenching around the stem",
-        "timing": "",
-        "source": "Maize Diseases and their Management (2024), p. 1"
+        "product": "bleaching powder Ca (ClO)₂",
+        "dose": "1.5g/15L of water",
+        "method": "Drenching",
+        "timing": "immediately after symptoms appeared",
+        "source": "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2026), p. 14"
       }
     ],
     "etl": "",
     "sources": [
-      "ICAR-IIMR, Maize Diseases and their Management (2024), p. 1",
-      "ICAR-IIMR, Speciality Maize Cultivation Practices for Livelihood Security (2024), p. 2",
-      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2024), p. 13",
-      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2024), p. 14"
-    ],
-    "verified": false,
-    "rejected_entries": [
-      "bleaching powder",
-      "ब्लिचिंग पाउडर (33 प्रतिशत) 10 किग्रा प्रति हेक्टेयर",
-      "ब्लिचिंग पाउडर 10 लीटर पानी में 3 ग्राम"
-    ],
-    "blocked": []
-  },
-  "common_rust": {
-    "causal_organism": "P. sorghi",
-    "cultural": [
-      "IMH 221 has shown tolerance to common rust.",
-      "Field sanitation",
-      "Destroy infected plants",
-      "Weed control",
-      "Maintain optimum plant stand",
-      "Planting before rainy season",
-      "Maintain low seed moisture (9%) at planting",
-      "Use early-maturing varieties or hybrids."
-    ],
-    "biological": [],
-    "chemical": [
-      {
-        "product": "Dithane M-45",
-        "dose": "2.4-4 g/L water",
-        "method": "Spray",
-        "timing": "repeat the spray at 15 days interval",
-        "source": "Speciality Maize Cultivation Practices for Livelihood Security (2024), p. 2"
-      },
-      {
-        "product": "Mancozeb (Indofil M-45)",
-        "dose": "2.5-4 g/L of water",
-        "method": "Spray of fungicide",
-        "timing": "at first appearance of pustules. If disease is severe, three sprays at 10 days interval are recommended.",
-        "source": "Major Diseases of Maize and their Management (2018), p. 16"
-      },
-      {
-        "product": "Propiconozole 25% EC (Tilt)",
-        "dose": "1 ml/L of water",
-        "method": "Spraying",
-        "timing": "",
-        "source": "Major Diseases of Maize and their Management (2018), p. 16"
-      }
-    ],
-    "etl": "",
-    "sources": [
-      "ICAR-IIMR, Maize Hybrids (2024), p. 20",
-      "ICAR-IIMR, Speciality Maize Cultivation Practices for Livelihood Security (2024), p. 2",
-      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2024), p. 13",
-      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2024), p. 14"
-    ],
-    "verified": false,
-    "rejected_entries": [
-      "Diathane M-45 2.4-4 g/litre water",
-      "Dithane M-45"
-    ],
-    "blocked": []
-  },
-  "curvularia_leaf_spot": {
-    "causal_organism": "Curvularia lunata (Wakker) Boedijn",
-    "cultural": [
-      "DMRH 1305 is tolerant to curvularia leaf spot.",
-      "ISCH 601 showed moderate resistance (MR) to CLS in the central-western zone (CWZ).",
-      "LPCH 2 showed moderate resistance under artificial epiphytotic conditions at hot spots.",
-      "LPCH 3 showed moderate resistance response under artificial epiphytotic conditions at hot spots.",
-      "Use the resistant cultivar/ hybrid available or recommended for their state/zone.",
-      "Remove the weeds in and around the field to make the crop safe from air borne infection.",
-      "Use resistant/tolerant hybrids and farmers are advised to choose particular resistant/tolerant hybrid for their location.",
-      "DMRH1305 is described as tolerant to curvularia leaf spot."
-    ],
-    "biological": [],
-    "chemical": [
-      {
-        "product": "Carbendazim 12% + Mencozeb 62.7%",
-        "dose": "2 g/L water",
-        "method": "Spray",
-        "timing": "35 and 55 DAS",
-        "source": "Speciality Maize Cultivation Practices for Livelihood Security (2024), p. 2"
-      },
-      {
-        "product": "Zineb 75%",
-        "dose": "@ 2 g/liter",
-        "method": "spray",
-        "timing": "at 35 and 55 DAS",
-        "source": "Maize Production for Food, Feed and Fodder (2019), p. 17"
-      },
-      {
-        "product": "Trichoderma chalk formulation + Mancozeb 63% or Thiram 40 F.S.",
-        "dose": "20 g Trichoderma chalk formulation + Mancozeb 63% or Thiram 40 F.S. @ 6 g/kg seed",
-        "method": "Seed treatment",
-        "timing": "",
-        "source": "Manual of Hybrid Seed Production Technology in Maize (2018), p. 45"
-      },
-      {
-        "product": "Carbendazim 12%+ Mancozeb 62%",
-        "dose": "2 g/L of solution",
-        "method": "Foliar spray",
-        "timing": "at 35 and 55 DAS as prophylactic spray or immediately after disease appearance",
-        "source": "Manual of Hybrid Seed Production Technology in Maize (2018), p. 45"
-      }
-    ],
-    "etl": "",
-    "sources": [
-      "ICAR-IIMR, Maize Hybrids (2024), p. 21",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 27",
-      "ICAR-IIMR, Maize Hybrids (2024), p. 41",
-      "ICAR-IIMR, Speciality Maize Cultivation Practices for Livelihood Security (2024), p. 2"
+      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2026), p. 14",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 133",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 134",
+      "ICAR-IIMR, Disease Management in Maize- a practical guide for healthy crops (2025), p. 1"
     ],
     "verified": false,
     "blocked": [],
-    "rejected_entries": []
-  },
-  "ear_rot": {
-    "causal_organism": "Penicillium viridicatum, P. cyclopium and Aspergillus glaucus",
-    "cultural": [
-      "Grow resistant varieties.",
-      "Reduce insect damage to cob.",
-      "Proper aeration during storage.",
-      "Harvest maize immediately when it reaches maturity; protect the seed coat from damage and ensure maximum grain cleaning.",
-      "Begin harvesting when moisture reaches 28 to 30 percent and field-dried maize is 15 percent or less; dry immediately using mechanical means.",
-      "Keep moisture in stored grain below 12-13 percent and minimize insect activity.",
-      "Clean harvesting, handling and drying equipment and storage bins before harvesting; remove broken maize grains, dust, external materials and debris; inspect and repair bins to prevent moisture leakage.",
-      "Inspect stored grain every 3 to 4 weeks for insect activity, high temperature, mold growth or sprouting on the grain surface."
-    ],
-    "biological": [
-      "Inoculate antagonistic strains of Stenotrophomonas, Bacillus and Trichoderma before harvest; this significantly reduced Aspergillus flavus in crops.",
-      "Use non-toxic (antoxigenic) Aspergillus flavus isolates for pre-harvest biological control; they can compete with and displace toxigenic strains.",
-      "Utilization of biocontrol agents such as Bacillus subtilis, Lactobacillus spp., Pseudomonas spp. Ralstonia spp. and Burkholderia spp. are effective at control and management of aflatoxins (Palumbo et al., 2006)"
-    ],
-    "chemical": [],
-    "etl": "",
-    "sources": [
-      "ICAR-IIMR, Management of Fall Armyworm & Aflatoxin in Maize (2024), p. 1",
-      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2024), p. 29",
-      "ICAR-IIMR, एफ्लाटॉक्सिन–इसके हानिकारक प्रभाव और मक्का (2021), p. 1",
-      "ICAR-IIMR, एफ्लाटॉक्सिन–इसके हानिकारक प्रभाव और मक्का (2021), p. 2"
-    ],
-    "verified": false,
     "rejected_entries": [
-      "Carbendazim",
-      "Mancozeb",
-      "Propiconazole",
-      "approved insecticide"
+      "bleaching powder  Drenching of the field if there is incidence of bacterial stalk rot",
+      "bleaching powder  Drenching of the field if there is incidence of bacterial stalk rot.",
+      "bleaching powder  to be used",
+      "ब्लिचिंग पाउडर (33 प्रतिशत) 10 किग्रा प्रति हेक्टेयर पौधों की जड़ों के नजदीक छिड़काव कर सिंचाई करें। मक्का की खरीफ फसल में पुष्पन से पहले इस रोग के लक्षण दिखाई देने पर।",
+      "ब्लिचिंग पाउडर 10 लीटर पानी में 3 ग्राम घोल बनाकर पौधे की जड़ों के पास मिट्टी में ड्रेन्च करें। मक्का की खरीफ फसल में पुष्पन से पहले इस रोग के लक्षण दिखाई देने पर; यही प्रक्रिया सात दिन बाद पुनः दोहराएं।"
     ],
-    "blocked": []
+    "from_card": true
   },
   "downy_mildew": {
-    "causal_organism": "Peronosclerospora sorghi Weston & Uppal Shaw",
+    "causal_organism": "Peronosclerospora, Sclerophthora, and Sclerospora species",
     "cultural": [
-      "Use the resistant cultivar/ hybrid available or recommended for their state/zone.",
+      "Zinc has been found to reduce downy mildew in maize.",
+      "Roughing and burning of infected crop debris.",
+      "Late Kharif plantation must be avoided.",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Downy mildew (sorghum / brown stripe / Rajasthan) for your state/zone; ask your KVK or the state agriculture department for the current list.",
       "Rouging, destruction and burning of infected plants.",
-      "Use resistant/tolerant hybrids and farmers are advised to check particular resistant/tolerant hybrid for their location before sowing.",
       "Adopt early planting; late kharif planting must be avoided.",
-      "Use resistant/tolerant hybrids and farmers are advised to choose particular resistant/tolerant hybrid for their location before sowing.",
-      "Use resistant/tolerant hybrids; farmers are advised to choose particular resistant/tolerant hybrid for their location before sowing.",
-      "The infected plants should be rogue out and destroyed.",
-      "The planting of crop before onset of rains minimizes the incidence of mildew."
+      "The infected plants should be rogue out and destroyed."
     ],
     "biological": [],
     "chemical": [
@@ -821,96 +613,369 @@
         "product": "Metalaxyl + Mancozeb",
         "dose": "0.1%",
         "method": "Foliar spray",
-        "timing": "",
-        "source": "Speciality Maize Cultivation Practices for Livelihood Security (2024), p. 2"
+        "timing": "at very first appearance of disease",
+        "source": "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2026), p. 14"
+      },
+      {
+        "product": "Amistar top (Azoxystrobin 18.2% w/w + Difenoconazole 11.4% w/w SC)",
+        "dose": "0.1%",
+        "method": "Foliar application",
+        "timing": "after appearance of first symptom.",
+        "source": "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 144"
       },
       {
         "product": "Metalaxyl (WS)",
         "dose": "3.0 g/kg seeds",
         "method": "Treat seeds",
         "timing": "",
-        "source": "Major Diseases of Maize and their Management (2018), p. 19"
-      },
-      {
-        "product": "Amistar top",
-        "dose": "0.1%",
-        "method": "Foliar spray",
-        "timing": "Immediately after symptom appearance.",
-        "source": "Major Diseases of Maize and their Management (2018), p. 19"
-      },
-      {
-        "product": "Apron 35 WS",
-        "dose": "2.5 g/kg seed",
-        "method": "Seed treatment",
-        "timing": "",
-        "source": "Maize Production Technologies in India (2017), p. 15"
-      },
-      {
-        "product": "metalaxyl (Ridomil 25 WP, Apron 35 SD)",
-        "dose": "@ 2.5g/kg seed",
-        "method": "Seed treatment",
-        "timing": "",
-        "source": "Maize Production System (2010), p. 62"
+        "source": "ICAR-IIMR, Major Diseases of Maize and their Management (2018), p. 19"
       }
     ],
     "etl": "",
     "sources": [
-      "ICAR-IIMR, Speciality Maize Cultivation Practices for Livelihood Security (2024), p. 2",
-      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2024), p. 13",
-      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2024), p. 14",
-      "ICAR-IIMR, मक्का में लगने वाले प्रमुख रोग एवं कीटों का प्राकृतिक तथा जैविक विधि से नियंत्रण (2024), p. 2"
+      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2026), p. 14",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 144",
+      "ICAR-IIMR, Major Diseases of Maize and their Management (2018), p. 19",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 133"
     ],
     "verified": false,
+    "blocked": [],
     "rejected_entries": [
-      "Apran 35 SD 4g/kg seed",
-      "Carbendazim",
-      "Fungicides",
-      "Mancozeb",
-      "Matalaxyl 2.5 g kg-1 seed",
-      "Propiconazole",
-      "एपगेन 35 एस.डी. 2.5 ग्राम/किलो ग्राम बीज",
-      "मेटालाक्सिल",
-      "रिडोमिल 25 डब्ल्यू. पी."
+      "Apran 35 SD 4 g/ kg seed Seed treatment especially for Karnataka",
+      "Apran 35 SD 4g/kg seed seed treatment before sowing",
+      "Apran 35 SD @ 4 g/ kg seed Seed treatment",
+      "Carbendazim  application timely application",
+      "Fungicides  Seed treatment",
+      "Mancozeb  application timely application",
+      "Matalaxyl 2.5 g kg-1 seed Seed treatment before sowing",
+      "Propiconazole  application timely application",
+      "एपगेन 35 एस.डी. 2.5 ग्राम/किलो ग्राम बीज बीजोपचार",
+      "जिंक मैंगनीज कार्बामिट 2.5 किग्रा. प्रति हे. छिड़काव",
+      "जीरम 27 प्रतिशत 3 ली0 है0 की दर से छिड़काव",
+      "जीरम 80 प्रतिशत 2 किलो ग्राम छिड़काव",
+      "मेटालाक्सिल  छिड़काव रोग के लक्षण दिखाई देने से पहले",
+      "मैक्जोजेब 75 प्रतिशत  छिड़काव",
+      "रिडोमिल 25 डब्ल्यू. पी.  छिड़काव रोग के लक्षण दिखाई देने से पहले"
     ],
-    "blocked": []
+    "from_card": true
   },
-  "zinc_deficiency": {
+  "grey_leaf_spot": {
     "causal_organism": "",
-    "cultural": [],
+    "cultural": [
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Grey leaf spot for your state/zone; ask your KVK or the state agriculture department for the current list."
+    ],
+    "biological": [],
+    "chemical": [],
+    "etl": "",
+    "sources": [],
+    "verified": false,
+    "blocked": [],
+    "rejected_entries": [],
+    "from_card": true
+  },
+  "common_rust": {
+    "causal_organism": "Puccinia sorghi Schw.",
+    "cultural": [
+      "Cultivation of early maturing varieties to escape severe infections.",
+      "Field sanitation",
+      "Destroy infected plants",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Common rust for your state/zone; ask your KVK or the state agriculture department for the current list.",
+      "Weed control",
+      "Maintain optimum plant stand",
+      "Planting before rainy season"
+    ],
     "biological": [],
     "chemical": [
       {
-        "product": "ZnSO4.7H2O",
-        "dose": "10 kg/acre",
-        "method": "should be applied",
-        "timing": "at sowing",
-        "source": "Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 90"
+        "product": "Mancozeb (Indofil M-45)",
+        "dose": "2.5-4 g/L of water",
+        "method": "Foliar spray",
+        "timing": "upon the first appearance of pustules. If required, three spray applications at 10 day intervals are recommended.",
+        "source": "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 144"
+      },
+      {
+        "product": "Propiconazole 25% EC",
+        "dose": "1 ml/L of water",
+        "method": "Foliar spray",
+        "timing": "",
+        "source": "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 144"
       }
     ],
     "etl": "",
     "sources": [
-      "ICAR-IIMR, मक्का की फसल के पोषण में जिंक का महत्व (2024), p. 1",
-      "ICAR-IIMR, Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 90",
-      "ICAR-IIMR, Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 96",
-      "ICAR-IIMR, कम समय में अधिक लाभ के लिए करें बेबी कॉर्न की खेती (2020), p. 2"
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 144",
+      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2026), p. 14",
+      "ICAR-IIMR, Speciality Maize Cultivation Practices for Livelihood Security (2024), p. 2",
+      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2024), p. 14"
     ],
     "verified": false,
+    "blocked": [],
     "rejected_entries": [
-      "जिंक सल्फेट और यूरिया 500 ग्राम जिंक सल्फेट और 2 किग्रा. यूरिया को 100 लीटर पानी में घोलकर"
+      "Diathane M-45 2.4-4 g/litre water Spray repeat the spray at 8-10 days interval",
+      "Dithane M-45  Spraying When spots (pustules) first appear on the leaf; three times at 15-day intervals after the first appearance of symptoms."
     ],
-    "blocked": []
+    "from_card": true
+  },
+  "curvularia_leaf_spot": {
+    "causal_organism": "Curvularia lunata",
+    "cultural": [
+      "Crop Rotation: Alternate with non-host crops to reduce pathogen load, bury infected residues to decrease survival rates and remove infected debris to limit spore sources.",
+      "Remove the weeds in and around the field to make the crop safe from air borne infection.",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Curvularia leaf spot for your state/zone; ask your KVK or the state agriculture department for the current list."
+    ],
+    "biological": [
+      "Seed Treatment with 20 g Trichoderma chalk formulation per kg seed."
+    ],
+    "chemical": [
+      {
+        "product": "Carbendazim 12% + Mancozeb 62.7%",
+        "dose": "2 g/L water",
+        "method": "Spray",
+        "timing": "35 and 55 DAS",
+        "source": "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2026), p. 14"
+      },
+      {
+        "product": "Carbendazim 12%+ Mancozeb 62%",
+        "dose": "2 g/L water",
+        "method": "Foliar Spray",
+        "timing": "at 35 and 55 DAS",
+        "source": "ICAR-IIMR, Disease Management in Maize- a practical guide for healthy crops (2025), p. 2"
+      },
+      {
+        "product": "Zineb 75%",
+        "dose": "2 g/L water",
+        "method": "Foliar Spray",
+        "timing": "at 35 and 55 DAS",
+        "source": "ICAR-IIMR, Disease Management in Maize- a practical guide for healthy crops (2025), p. 2"
+      },
+      {
+        "product": "Mancozeb 63%",
+        "dose": "6 g/kg seed",
+        "method": "Seed Treatment",
+        "timing": "",
+        "source": "ICAR-IIMR, Disease Management in Maize- a practical guide for healthy crops (2025), p. 2"
+      },
+      {
+        "product": "Thiram 40 F.S.",
+        "dose": "6 g/kg seed",
+        "method": "Seed Treatment",
+        "timing": "",
+        "source": "ICAR-IIMR, Disease Management in Maize- a practical guide for healthy crops (2025), p. 2"
+      },
+      {
+        "product": "Trichoderma chalk formulation + Mancozeb 63% or Thiram 40 F.S.",
+        "dose": "20 g Trichoderma chalk formulation + Mancozeb 63% or Thiram 40 F.S. @ 6 g/kg seed",
+        "method": "Seed treatment",
+        "timing": "",
+        "source": "ICAR-IIMR, Manual of Hybrid Seed Production Technology in Maize (2018), p. 45"
+      }
+    ],
+    "etl": "",
+    "sources": [
+      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2026), p. 14",
+      "ICAR-IIMR, Disease Management in Maize- a practical guide for healthy crops (2025), p. 2",
+      "ICAR-IIMR, Manual of Hybrid Seed Production Technology in Maize (2018), p. 45",
+      "ICAR-IIMR, Speciality Maize Cultivation Practices for Livelihood Security (2024), p. 2"
+    ],
+    "verified": false,
+    "blocked": [],
+    "rejected_entries": [],
+    "from_card": true
+  },
+  "shoot_fly": {
+    "causal_organism": "Atherigona soccata",
+    "cultural": [
+      "Removal and destruction of dead hearts",
+      "Sowing must be completed by first fortnight of February",
+      "Removal and destruction of dead hearts prevents further spread of the insect.",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Shoot fly for your state/zone; ask your KVK or the state agriculture department for the current list.",
+      "Deep summer ploughing followed by fallowing helps in exposing resting stage of pests.",
+      "Inter-cropping with legume reduces borer incidence; maize-soybean/Maize-Cowpea/ Maize-Green gram are some of the good examples.",
+      "Use of well decomposed farm yard manure (FYM) reduces termite attack."
+    ],
+    "biological": [
+      "The page recommends attention to biological pest control methods in the region."
+    ],
+    "chemical": [
+      {
+        "product": "imidacloprid 600 FS",
+        "dose": "6 ml/kg seed",
+        "method": "Seed treatment",
+        "timing": "",
+        "source": "ICAR-IIMR, Insect Pest Management in Maize- a practical guide for healthy crops (2025), p. 2"
+      },
+      {
+        "product": "thiamethoxam 30 FS",
+        "dose": "8.0 ml per kg seed",
+        "method": "Seed treatment",
+        "timing": "",
+        "source": "ICAR-IIMR, Insect Pest Management in Maize- a practical guide for healthy crops (2025), p. 2"
+      },
+      {
+        "product": "Fipronil",
+        "dose": "4 ml /kg seed",
+        "method": "Seed treatment",
+        "timing": "",
+        "source": "ICAR-IIMR, Maize Production in India- a guide of best sowing practices for maize (2025), p. 2"
+      },
+      {
+        "product": "Dimethoate 30% EC",
+        "dose": "300 ml per acre",
+        "method": "स्प्रे",
+        "timing": "",
+        "source": "ICAR-IIMR, मक्का: आलू अन्त – फसल उत्पादन तकनीक (2023), p. 4"
+      },
+      {
+        "product": "Imidacloprid Fipronil (Imidacloprid Fipronil)",
+        "dose": "4 g/kg seed ; 4 ml litre/kg seed (4 g/kg seed; 4 ml/liter seed)",
+        "method": "बीज उपचार",
+        "timing": "",
+        "source": "ICAR-IIMR, मध्य प्रदेश में मक्का/लोबिया/मक्का-लोबिया–आलू फसल चक्र में पोषक तत्व प्रबंधन (2021), p. 3"
+      }
+    ],
+    "etl": "",
+    "sources": [
+      "ICAR-IIMR, Insect Pest Management in Maize- a practical guide for healthy crops (2025), p. 2",
+      "ICAR-IIMR, Maize Production in India- a guide of best sowing practices for maize (2025), p. 2",
+      "ICAR-IIMR, मक्का: आलू अन्त – फसल उत्पादन तकनीक (2023), p. 4",
+      "ICAR-IIMR, मध्य प्रदेश में मक्का/लोबिया/मक्का-लोबिया–आलू फसल चक्र में पोषक तत्व प्रबंधन (2021), p. 3"
+    ],
+    "verified": false,
+    "blocked": [
+      "carbaryl",
+      "carbofuran",
+      "carbofuran 10 per cent",
+      "endosulfan (35 EC)"
+    ],
+    "rejected_entries": [
+      "Methyl demeton 25% EC 400 मि.ली. प्रति एकड़ स्प्रे",
+      "Thiomethoxam 30 FS 8ml/kg seed Seed treatment Before sowing spring maize",
+      "gaucho 600FS 6.0 ml/ kg seed Seed treatment",
+      "कार्बफ्यूरान 3 जी 20 कि.ग्रा. प्रति हे० 500-600 लीटर पानी में घोलकर छिड़काव",
+      "कार्बारिल 2.5 ग्राम प्रति लीटर पानी छिड़काव बुवाई के 20-25 दिन बाद",
+      "क्यूनालफास 25 प्रतिशत ई०सी० 1.50 लीटर प्रति हे० 500-600 लीटर पानी में घोलकर छिड़काव",
+      "डाईमेथोएट 30 प्रतिशत ई०सी० 1.0 ली० प्रति हे० 500-600 लीटर पानी में घोलकर छिड़काव",
+      "फोरेट 10 जी. 12.5 कि.ग्रा. प्रति हेक्टेयर भूमि में प्रयोग करें बुवाई के समय",
+      "फोरेट 10 जी. 40 किग्रा. प्रति है. बुवाई के समय प्रयोग करें बुवाई के समय",
+      "फोरेट 10 जी. 5 ग्राम दाना प्रति 5 मीटर लाइन भूमि में प्रयोग करें बुवाई के समय"
+    ],
+    "from_card": true
+  },
+  "viral_disease": {
+    "causal_organism": "Maize chlorotic mottle virus",
+    "cultural": [
+      "Adopt cultural practices.",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Viral disease (mosaic / chlorotic stripe) for your state/zone; ask your KVK or the state agriculture department for the current list."
+    ],
+    "biological": [],
+    "chemical": [],
+    "etl": "",
+    "sources": [
+      "ICAR-IIMR, मक्का (2017), p. 5"
+    ],
+    "verified": false,
+    "blocked": [],
+    "rejected_entries": [],
+    "from_card": true
+  },
+  "ear_rot": {
+    "causal_organism": "Penicillium viridicatum, P. cyclopium and Aspergillus glaucus",
+    "cultural": [
+      "Avoid heaping of cobs/whole plants; regular rotation of cob during drying is required.",
+      "May use hanging of cobs tied together with husk under shed.",
+      "Proper sun drying of the cob (<15% moisture) & shelling thereafter.",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Ear/cob rot (Fusarium, Aspergillus) for your state/zone; ask your KVK or the state agriculture department for the current list.",
+      "Normally around 10 days plus proper sun drying is required for getting desired moisture content for shelling.",
+      "Drying of the cob/grain by dryer: Installation of dryer at marketing yard & mobile dryer in growing areas.",
+      "Shelling properly dried cob (<15% grain moisture cobs) gives lesser cut grain and reduced chances of aflatoxin development."
+    ],
+    "biological": [
+      "Use non-toxic (antoxigenic) Aspergillus flavus isolates for pre-harvest biological control; they can compete with and displace toxigenic strains.",
+      "Utilization of biocontrol agents such as Bacillus subtilis, Lactobacillus spp., Pseudomonas spp. Ralstonia spp. and Burkholderia spp. are effective at control and management of aflatoxins (Palumbo et al., 2006)"
+    ],
+    "chemical": [],
+    "etl": "",
+    "sources": [
+      "ICAR-IIMR, Aflatoxin Management in Maize (2025), p. 1",
+      "ICAR-IIMR, Aflatoxin Management in Maize (2025), p. 2",
+      "ICAR-IIMR, Scientific Harvesting and Post Harvesting Operations for quality maize production (2025), p. 2",
+      "ICAR-IIMR, Specialty Maize Cultivation Practices for Livelihood Security (2024), p. 29"
+    ],
+    "verified": false,
+    "blocked": [],
+    "rejected_entries": [
+      "Carbendazim  application timely application",
+      "Mancozeb  application timely application",
+      "Propiconazole  application timely application",
+      "approved insecticide  Treat storage bins before filling. Before filling the bins."
+    ],
+    "from_card": true
+  },
+  "corn_earworm": {
+    "causal_organism": "Helicoverpa armigera",
+    "cultural": [
+      "Hand-picking and destruction of larvae.",
+      "Installation of pheromone traps @10/ ha for monitoring purpose.",
+      "Removal and destruction of larvae.",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Cob borer / earworm (Helicoverpa armigera) for your state/zone; ask your KVK or the state agriculture department for the current list.",
+      "Wiseman et al. (1992) observed that maysin imparts resistance to FAW and Corn earworm Helicoverpa zea.",
+      "regular surveillance and monitoring is required at ear emergence stage",
+      "early stage collection of larvae through hand picking and destruction is helpful which prevents its further spread"
+    ],
+    "biological": [
+      "Natural enemies present in the maize ecosystem are Trichogramma, Braconids, Tachinids, and NPV.",
+      "Release of Trichogramma chilonis @ 8 cards/ha.",
+      "Natural enemies present in maize ecosystem will control Helicoverpa population (Trichogramma, Braconids and Tachinids).",
+      "Spraying of HNPV @ 500 LE/ha"
+    ],
+    "chemical": [
+      {
+        "product": "Neem based products",
+        "dose": "5 ml/l",
+        "method": "Spraying with boom sprayer",
+        "timing": "at cob formation stage",
+        "source": "ICAR-IIMR, Integrated Management Strategies for Major Crop Pests and Diseases in Developing Countries (2020), p. 28"
+      },
+      {
+        "product": "Bt. formulations (Dipel)",
+        "dose": "2 g/l of water",
+        "method": "Spraying with boom sprayer",
+        "timing": "at cob formation stage",
+        "source": "ICAR-IIMR, Integrated Management Strategies for Major Crop Pests and Diseases in Developing Countries (2020), p. 28"
+      },
+      {
+        "product": "Spinosad (45 SC)",
+        "dose": "0.3 ml/l of water",
+        "method": "Spraying with boom sprayer",
+        "timing": "at cob formation stage",
+        "source": "ICAR-IIMR, Integrated Management Strategies for Major Crop Pests and Diseases in Developing Countries (2020), p. 28"
+      }
+    ],
+    "etl": "",
+    "sources": [
+      "ICAR-IIMR, Integrated Management Strategies for Major Crop Pests and Diseases in Developing Countries (2020), p. 28",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 99",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 115",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 123"
+    ],
+    "verified": false,
+    "blocked": [
+      "nuvan (dichlorvos)"
+    ],
+    "rejected_entries": [
+      "Ekalux 25 EC (quinalphos)  spray of Ekalux 25 EC (quinalphos) If the population is high"
+    ],
+    "from_card": true
   },
   "armyworm_cutworm": {
-    "causal_organism": "Mythimna separata",
+    "causal_organism": "Mythimna spp",
     "cultural": [
+      "Collection and destruction of the grown up larvae of cutworm",
       "scarecrow",
       "metal traps",
       "pheromone traps",
       "Deep summer ploughing followed by fallowing helps in exposing resting stage of pests.",
-      "Inter-cropping with legume reduces borer incidence; maize-soybean/Maize-Cowpea/ Maize-Green gram are some of the good examples.",
-      "Use of well decomposed farm yard manure (FYM) reduces termite attack.",
-      "Plant spacing 75 cm x 20 cm in Kharif and 60 cm x 20 cm in Rabi is recommended.",
-      "Balanced use of fertilizers (NPK 120:60:40) kg/ha and supplement of micronutrient are the some of the key cultural practices recommended."
+      "Inter-cropping with legume reduces borer incidence; maize-soybean/Maize-Cowpea/ Maize-Green gram are some of the good examples."
     ],
     "biological": [
       "neem oil spray"
@@ -918,57 +983,69 @@
     "chemical": [],
     "etl": "",
     "sources": [
-      "ICAR-IIMR, मक्का में लगने वाले प्रमुख रोग एवं कीटों का प्राकृतिक तथा जैविक विधि से नियंत्रण (2024), p. 1",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 124",
       "ICAR-IIMR, Success Story of Promotion of Improved Technology of Maize Production in NEH Region (2021), p. 90",
-      "ICAR-IIMR, Integrated Management Strategies for Major Crop Pests and Diseases in Developing Countries (2020), p. 82",
       "ICAR-IIMR, Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 143"
     ],
     "verified": false,
     "blocked": [],
-    "rejected_entries": []
+    "rejected_entries": [],
+    "from_card": true
   },
-  "grey_leaf_spot": {
-    "causal_organism": "",
+  "maize_aphid": {
+    "causal_organism": "Rhopalosiphum maidis",
+    "cultural": [
+      "Mechanical destruction of infested shoots.",
+      "Chemical control should be discouraged until the population of aphids reaches damaging proportion.",
+      "Mechanical removal of infested shoots.",
+      "Conserve predators such as mirid bug, lady birdbeetles, lacewing, wasp, dragonfly, spiders, robber fly, reduviid bug, praying mantis, fire ants, big eyed bugs, pentatomid bug, earwigs, ground beetles, rove beetles etc.",
+      "Deep summer ploughing followed by fallowing helps in exposing resting stage of pests.",
+      "Inter-cropping with legume reduces borer incidence; maize-soybean/Maize-Cowpea/ Maize-Green gram are some of the good examples."
+    ],
+    "biological": [
+      "Conservation of coccinellids, chrysopids and syrphids that are found to feed on the aphids will reduce the numbers considerably without any insecticidal spray.",
+      "Natural control by predacious coccinellids and syrphids does not allow aphid colonies to inflict significant damage.",
+      "Conservation of natural enemies such as coccinellids, chrysopids and syrphids that are found to feed on the aphids.",
+      "Chrysoperla carnea @ 5000 first instars grub/acre for two releases for 15 days to control maize aphids."
+    ],
+    "chemical": [],
+    "etl": "",
+    "sources": [
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 100",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 124",
+      "ICAR-IIMR, Management of Fall Armyworm & Aflatoxin in Maize (2024), p. 20",
+      "ICAR-IIMR, Integrated Management Strategies for Major Crop Pests and Diseases in Developing Countries (2020), p. 83"
+    ],
+    "verified": false,
+    "blocked": [],
+    "rejected_entries": [],
+    "from_card": true
+  },
+  "thrips": {
+    "causal_organism": "Frankliniella occidentalis",
     "cultural": [],
     "biological": [],
     "chemical": [],
     "etl": "",
-    "sources": [
-      "ICAR-IIMR, बदलती जलवायु के नकारात्मक प्रभाव के प्रति मक्का की प्रतिरोधक क्षमता बढ़ाने में जंगली प्रजातियों का उपयोग (2023), p. 3"
-    ],
+    "sources": [],
     "verified": false,
-    "blocked": [],
-    "rejected_entries": []
-  },
-  "viral_disease": {
-    "causal_organism": "Maize chlorotic mottle virus",
-    "cultural": [
-      "Use resistant varieties.",
-      "Adopt cultural practices."
+    "blocked": [
+      "carbofuran",
+      "carbofuran 10 per cent"
     ],
-    "biological": [],
-    "chemical": [],
-    "etl": "",
-    "sources": [
-      "ICAR-IIMR, बदलती जलवायु के नकारात्मक प्रभाव के प्रति मक्का की प्रतिरोधक क्षमता बढ़ाने में जंगली प्रजातियों का उपयोग (2023), p. 3",
-      "ICAR-IIMR, मक्का (2017), p. 5",
-      "ICAR-IIMR, मक्का (2017), p. 17"
-    ],
-    "verified": false,
-    "blocked": [],
-    "rejected_entries": []
+    "rejected_entries": [],
+    "from_card": true
   },
   "pythium_stalk_rot": {
     "causal_organism": "Pythium",
     "cultural": [
-      "Use of disease-resistant hybrids, crop rotation, tillage, and balanced fertility, insect and weed control.",
+      "Removing plant debris from the field or accelerating its decomposition is crucial.",
       "Plant good quality healthy and injury free seed for high germination.",
       "Proper seed bed preparation, planting seed in warm, fairly moist soil (above 15.80C).",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Pythium stalk rot for your state/zone; ask your KVK or the state agriculture department for the current list.",
       "Correct placement of fertilizer, herbicide and other pesticides.",
       "Regulate planting time between 10 and 20th July in North India.",
-      "Plant population not to exceed 50,000/ha in endemic areas.",
-      "Good field drainage to avoid water logging that helps in zoospore dispersal.",
-      "Removal of previous crop debris."
+      "Plant population not to exceed 50,000/ha in endemic areas."
     ],
     "biological": [
       "Enrich the soil with biocontrol agents impregnated composts for good development of antagonists against the soil borne pathogens.",
@@ -977,133 +1054,40 @@
     "chemical": [
       {
         "product": "Captan",
-        "dose": "1 ग्राम प्रति लीटर पानी",
-        "method": "गांठों के साथ डालें",
+        "dose": "2.5 g/ kg",
+        "method": "Seed treatment",
         "timing": "",
-        "source": "मक्का: आलू अन्त – फसल उत्पादन तकनीक (2023), p. 4"
+        "source": "ICAR-IIMR, Maize Production in India- a guide of best sowing practices for maize (2025), p. 2"
       },
       {
         "product": "Thiram/Captan",
-        "dose": "@ 2 g/kg seed",
+        "dose": "2 g/kg seed",
         "method": "Fungicides seed treatment",
         "timing": "",
-        "source": "Maize Production System (2010), p. 59"
+        "source": "ICAR-IIMR, Maize Production System (2010), p. 59"
       }
     ],
     "etl": "",
     "sources": [
-      "ICAR-IIMR, मक्का: आलू अन्त – फसल उत्पादन तकनीक (2023), p. 4",
-      "ICAR-IIMR, मध्य प्रदेश में मक्का/लोबिया/मक्का-लोबिया–आलू फसल चक्र में पोषक तत्व प्रबंधन (2021), p. 3",
-      "ICAR-IIMR, Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 44",
-      "ICAR-IIMR, Maize Production for Food, Feed and Fodder (2019), p. 11"
+      "ICAR-IIMR, Maize Production in India- a guide of best sowing practices for maize (2025), p. 2",
+      "ICAR-IIMR, Maize Production System (2010), p. 59",
+      "ICAR-IIMR, Training manual on Climate smart maize agriculture for food and energy security in India (2026), p. 132",
+      "ICAR-IIMR, मक्का: आलू अन्त – फसल उत्पादन तकनीक (2023), p. 4"
     ],
     "verified": false,
+    "blocked": [],
     "rejected_entries": [
-      "Captain 2.5 ग्राम प्रति किलोग्राम बीज"
+      "Captain 2.5 ग्राम प्रति किलोग्राम बीज बीज उपचार"
     ],
-    "blocked": []
-  },
-  "termite": {
-    "causal_organism": "",
-    "cultural": [],
-    "biological": [],
-    "chemical": [
-      {
-        "product": "Imidacloprid",
-        "dose": "4.0 g kg-1 seed",
-        "method": "Seed treatment",
-        "timing": "before sowing",
-        "source": "Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 44"
-      },
-      {
-        "product": "Fipronil",
-        "dose": "4ml/Kg seed",
-        "method": "seed treatment",
-        "timing": "before sowing",
-        "source": "Maize Production for Food, Feed and Fodder (2019), p. 11"
-      }
-    ],
-    "etl": "",
-    "sources": [
-      "ICAR-IIMR, मध्य प्रदेश में मक्का/लोबिया/मक्का-लोबिया–आलू फसल चक्र में पोषक तत्व प्रबंधन (2021), p. 5",
-      "ICAR-IIMR, Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 44",
-      "ICAR-IIMR, बिहार में एकल संकर मक्का बीज उत्पादन की संभावनाऐं एवं समस्याऐं (2020), p. 5",
-      "ICAR-IIMR, Maize Production for Food, Feed and Fodder (2019), p. 11"
-    ],
-    "verified": false,
-    "rejected_entries": [
-      "Chlorpyriphos",
-      "Imidachlorpid (Gaucho) 6 ml/kg",
-      "Imidachlorpid 6.0 ml kg-1 seed",
-      "Imidachlorpit 4.0 g kg-1 seed",
-      "cruiser 70 WS",
-      "imidachlopid",
-      "क्लोरपायरीफोस चूर्ण 25 किलो ग्राम प्रति हेक्टेयर",
-      "क्लोरोपाइरीफास",
-      "फिप्रोनील के दाने"
-    ],
-    "blocked": []
-  },
-  "corn_earworm": {
-    "causal_organism": "Helicoverpa armigera",
-    "cultural": [
-      "Hand picking and destruction of larvae.",
-      "Installation of pheromone traps @ 10/ ha for monitoring purpose.",
-      "Deep summer ploughing followed by fallowing helps in exposing resting stage of pests.",
-      "Inter-cropping with legume reduces borer incidence; maize-soybean/Maize-Cowpea/ Maize-Green gram are some of the good examples.",
-      "Use of well decomposed farm yard manure (FYM) reduces termite attack.",
-      "Plant spacing 75 cm x 20 cm in Kharif and 60 cm x 20 cm in Rabi is recommended.",
-      "Balanced use of fertilizers (NPK 120:60:40) kg/ha and supplement of micronutrient are the some of the key cultural practices recommended.",
-      "Cultivate sweet corn hybrids with husks well covering the ear-tip."
-    ],
-    "biological": [
-      "Release of Trichogramma chilonis @ 8 cards/ha.",
-      "Natural enemies present in maize ecosystem will control Helicoverpa population (Trichogramma, Braconids and Tachinids).",
-      "Spraying of HNPV @ 500 LE/ha",
-      "Chrysoperla: 50,000 ha-1 twice during the season with a gap of 15 days.",
-      "Ha NPV is used for controlling H. armigera attacking maize; field application dosage is not specified.",
-      "Release 1-3 days old larvae on plants along with dust or dropped from the corrugated paper strips; paper strip with stalked Chrysoperla eggs stapled on the lower surface of leaf.",
-      "50,000 ha-1 twice during the season with a gap of 15 days.",
-      "For Ha NPV production, the diet used for rearing H.armigera is poured at 4gm/ cell and the diet surface is uniformly sprayed with virus prepared in distilled sterilized water at 18x106 POBs/ml. 80 percent of the available 5-7 day old larvae are utilized for Ha NPV production; trays are incubated at 260C for 7 days, and diseased/dead larvae are harvested after 7 days and macerated in distilled/ sterilized water."
-    ],
-    "chemical": [
-      {
-        "product": "Neem based products",
-        "dose": "@ 5 ml/l",
-        "method": "Spraying with boom sprayer",
-        "timing": "at cob formation stage",
-        "source": "Integrated Management Strategies for Major Crop Pests and Diseases in Developing Countries (2020), p. 28"
-      },
-      {
-        "product": "Spinosad (45 SC)",
-        "dose": "@ 0.3 ml/l of water",
-        "method": "Spraying with boom sprayer",
-        "timing": "at cob formation stage",
-        "source": "Integrated Management Strategies for Major Crop Pests and Diseases in Developing Countries (2020), p. 28"
-      }
-    ],
-    "etl": "",
-    "sources": [
-      "ICAR-IIMR, Integrated Management Strategies for Major Crop Pests and Diseases in Developing Countries (2020), p. 21",
-      "ICAR-IIMR, Integrated Management Strategies for Major Crop Pests and Diseases in Developing Countries (2020), p. 27",
-      "ICAR-IIMR, Integrated Management Strategies for Major Crop Pests and Diseases in Developing Countries (2020), p. 28",
-      "ICAR-IIMR, Integrated Management Strategies for Major Crop Pests and Diseases in Developing Countries (2020), p. 82"
-    ],
-    "verified": false,
-    "rejected_entries": [
-      "Bt. formulations (Dipel) @ 2 g/l of water"
-    ],
-    "blocked": []
+    "from_card": true
   },
   "polysora_rust": {
-    "causal_organism": "Puccinia polysora Underw",
+    "causal_organism": "Puccinia polysora Underw.",
     "cultural": [
-      "Use the resistant cultivar/ hybrid available or recommended for their state/zone.",
       "Late planting must be avoided.",
       "Use crop rotation with non-cereal crops.",
       "Destruction of crop debris.",
-      "Use resistant/tolerant hybrids and farmers are advised to check particular resistant/tolerant hybrid for their location.",
-      "It is always advisable to use resistant varieties.",
+      "Grow a hybrid or variety that is recommended as resistant or tolerant to Polysora (southern) rust for your state/zone; ask your KVK or the state agriculture department for the current list.",
       "Residue management through sanitation, tillage and crop rotation.",
       "Ploughing down of crop debris may reduce early infection."
     ],
@@ -1114,42 +1098,93 @@
         "dose": "2-3g/L of water",
         "method": "sprays",
         "timing": "Two sprays at 15 days interval immediately after symptoms (pustules) appearance.",
-        "source": "Manual of Hybrid Seed Production Technology in Maize (2018), p. 49"
-      },
-      {
-        "product": "Dithane M-45",
-        "dose": "2-2.5 gm/liter",
-        "method": "sprays",
-        "timing": "three sprays beginning from first appearance of symptoms at 15 days interval",
-        "source": "Maize Production Technologies in India (2017), p. 13"
+        "source": "ICAR-IIMR, Manual of Hybrid Seed Production Technology in Maize (2018), p. 49"
       }
     ],
     "etl": "",
     "sources": [
-      "ICAR-IIMR, Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 112",
-      "ICAR-IIMR, Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 114",
-      "ICAR-IIMR, Major Diseases of Maize and their Management (2018), p. 6",
-      "ICAR-IIMR, Major Diseases of Maize and their Management (2018), p. 8"
+      "ICAR-IIMR, Manual of Hybrid Seed Production Technology in Maize (2018), p. 49",
+      "ICAR-IIMR, Major Diseases of Maize and their Management (2018), p. 17",
+      "ICAR-IIMR, Maize Production Technologies in India (2017), p. 13",
+      "ICAR-IIMR, Rabi Maize – Opportunities and Challenges (2013), p. 19"
     ],
     "verified": false,
     "blocked": [],
-    "rejected_entries": []
+    "rejected_entries": [],
+    "from_card": true
   },
-  "thrips": {
+  "termite": {
     "causal_organism": "",
     "cultural": [],
     "biological": [],
-    "chemical": [],
+    "chemical": [
+      {
+        "product": "Fipronil",
+        "dose": "4 ml /kg seed",
+        "method": "Seed treatment",
+        "timing": "",
+        "source": "ICAR-IIMR, Maize Production in India- a guide of best sowing practices for maize (2025), p. 2"
+      },
+      {
+        "product": "Imidacloprid",
+        "dose": "4.0 g kg-1 seed",
+        "method": "Seed treatment",
+        "timing": "before sowing",
+        "source": "ICAR-IIMR, Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 44"
+      }
+    ],
     "etl": "",
     "sources": [
-      "ICAR-IIMR, Guidelines for Testing Maize Cultivars (2015), p. 17",
-      "ICAR-IIMR, Maize Production System (2010), p. 50"
+      "ICAR-IIMR, Maize Production in India- a guide of best sowing practices for maize (2025), p. 2",
+      "ICAR-IIMR, Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 44",
+      "ICAR-IIMR, बिहार में एकल संकर मक्का बीज उत्पादन की संभावनाऐं एवं समस्याऐं (2020), p. 5",
+      "ICAR-IIMR, Maize Production for Food, Feed and Fodder (2019), p. 11"
     ],
     "verified": false,
-    "blocked": [
-      "carbofuran",
-      "carbofuran 10 per cent"
+    "blocked": [],
+    "rejected_entries": [
+      "Chlorpyriphos  Seed treatment",
+      "cruiser 70 WS  Seed treatment",
+      "imidachlopid  Seed treatment",
+      "क्लोरपायरीफोस चूर्ण 25 किलो ग्राम प्रति हेक्टेयर अंतिम जुताई के समय डालना अंतिम जुताई के समय",
+      "क्लोरोपाइरीफास  बीज उपचार",
+      "क्लोरोपाइरीफोस 20 ई.सी. 2.5 लीटर मात्रा को 5 लीटर पानी में घोलकर 20 किलो ग्राम बालू में मिलाकर प्रति ह. की दर से बुवाई के पहले मिट्टी में मिला दें अन्तिम जुताई पर",
+      "क्लोरोपायरिफास कीटनाशक दवा  उपचारित बीजों का प्रयोग दीमक के प्रकोप वाले क्षेत्रों में",
+      "क्लोरोपायरिफास कीटनाशक दवा 20 से 25 कि.ग्रा. प्रति हेक्टेयर उपयोग करना चाहिए खड़ी फसल में दीमक का प्रकोप होने पर",
+      "फिप्रोनील के दाने  दाने डालना हल्का पानी लगाने के बाद"
     ],
-    "rejected_entries": []
+    "from_card": true
+  },
+  "zinc_deficiency": {
+    "causal_organism": "",
+    "cultural": [],
+    "biological": [],
+    "chemical": [
+      {
+        "product": "Zinc sulphate",
+        "dose": "5 to 12.5 kg per acre",
+        "method": "मिट्टी में प्रयोग",
+        "timing": "बुआई से पहले फसल बढ़वार के दौरान उपयोग में लाया जा सकता है। जिंक की कमी की गंभीरता और मिट्टी परीक्षण के परिणामों के आधार पर।",
+        "source": "ICAR-IIMR, मक्का की फसल के पोषण में जिंक का महत्व (2024), p. 2"
+      },
+      {
+        "product": "ZnSO4.7H2O",
+        "dose": "10 kg/acre",
+        "method": "should be applied",
+        "timing": "at sowing",
+        "source": "ICAR-IIMR, Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 90"
+      }
+    ],
+    "etl": "",
+    "sources": [
+      "ICAR-IIMR, मक्का की फसल के पोषण में जिंक का महत्व (2024), p. 2",
+      "ICAR-IIMR, Maize Production Technology and Management Strategies for Fall Armyworm (2020), p. 90"
+    ],
+    "verified": false,
+    "blocked": [],
+    "rejected_entries": [
+      "जिंक  सिंचाई प्रणालियों, विशेष रूप से ड्रिप या स्प्रिंकलर प्रणाली के माध्यम से"
+    ],
+    "from_card": true
   }
 }
